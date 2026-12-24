@@ -151,3 +151,18 @@ Summaries of published pages, not quotations. "(closing investor)" means the obj
 - [Electra](https://www.sharktankblog.com/business/electra/): Everyone was leaving until the founder mentioned famous athletes ready to join; Barbara then made an offer conditional on one of them joining. Note: sources differ on the ask: $200K on the pitch page and $350K in the index. Of the deal amount, $250K is a line of credit.
 - [Tech21](https://bizzbucket.co/tech-21-dragons-den-update/): The founder stumbled on the numbers, then revealed a contract with Apple worth about £1 million, and offers poured in.
 - [DrivenMedia](https://startups.co.uk/dragons-den/series-15-episode-13/): Jenny Campbell has a finance background, liked the interest from specific insurers, and was the only one willing to mentor.
+
+## Arab pitches (Egypt, not counted in the sample)
+
+Real pitches from Shark Tank Egypt, for examples only. They were not picked at random, so they are not part of any sample count and they add no new factors. Prefer them when the founder or the market is Arab. "Advice" means the source reports what the panel advised, not a stated reason for refusing. Amounts are in Egyptian pounds (EGP).
+
+### Strong competition or easy to copy
+
+**Funded**
+
+- [Makkook AI](https://www.youm7.com/7624110): Some investors argued that general AI assistants could already do complex tasks and would soon reach similar results.
+- [Fairclo](https://www.dostor.org/4296308): Advice: the same idea already exists in Europe, so avoid repeating it.
+
+**Not funded**
+
+- [Akoub](https://www.dostor.org/4284024): Advice: find a new vision that differs from what others do.
