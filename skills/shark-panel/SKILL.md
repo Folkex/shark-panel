@@ -71,12 +71,13 @@ The report has two parts. Part one is a single page of at most 350 words that a 
 
 **Part one: the page**
 1. **Result:** one sentence with the number of sharks that would invest, need evidence or are out, and the main obstacle.
-2. **Decisions:** a table with four rows: shark, decision, what decided it (a few words), offer and valuation. Under it, the range from the lowest to the highest valuation. Never give an average or a single "fair" price.
+2. **Decisions:** a table with four rows: shark, decision, what decided it (a few words), offer and valuation. Under it, the range from the lowest to the highest valuation, and the reason the highest and lowest differ. Never give an average or a single "fair" price.
 3. **Top three reasons to invest:** the strongest facts in the founder's favor, from the cards.
 4. **Top three objections:** the panel's top three, in order. For each, the fact behind it and the answer or evidence to prepare.
-5. **Next steps:** at most three, in order. For each, what to do and the result that would change a shark's mind.
-6. **What changed since last time:** only for a returning founder.
-7. One line: "Pitch practice, not investment or legal advice. The offers are negotiating positions, not a valuation."
+5. **Your price:** always include this, even when valuation is not in the top three, because investors ask about it often and the sharks settle it in their offers. In one or two sentences: the founder's valuation next to the range of offers, and the one fact or sum to defend it with.
+6. **Next steps:** at most three, in order. For each, what to do and the result that would change a shark's mind.
+7. **What changed since last time:** only for a returning founder.
+8. One line: "Pitch practice, not investment or legal advice. The offers are negotiating positions, not a valuation."
 
 **Part two: the detail**, under its own heading
 1. **Why the sharks would accept or refuse:** three tables, **Reasons to accept**, **Reasons to refuse** and **Not known yet**, with the columns factor, what your project shows (with its grade), shark, and how often it came up in our sample. For each reason to refuse and each unknown, what would turn it around. Then this note: "The sample is 119 US pitches for objections and 53 deals from the US, UK and India for reasons to fund. The counts show what investors talk about. They do not show your chance of funding, and they did not decide the result."
