@@ -96,3 +96,20 @@ Summaries of published pages, not quotations. "(closing investor)" means the obj
 - [Classroom Jams](https://www.sharktankblog.com/business/classroom-jams/): They liked the song performance, and O'Leary saw the value in the publishing rights, so they required the rights and paid a royalty rather than leaving ownership with the founder. Note: the source's index lists Mark Cuban as an investor, while the pitch page lists Kevin Harrington. The offer was for the publishing rights, not equity in the company.
 - [GripIt Fixings](https://bmmagazine.co.uk/entrepreneur-interviews/teenager-jordan-daykin-tames-tv-dragon-deborah-meaden-invests/): A practical, competitively priced solution to a common problem, a clear and persistent young founder, and a patent already in place.
 - [Nimble](https://dragonsden.blog.gov.uk/2020/03/08/dragons-den-series-17-episode-9/): The pitch was heading for failure over the numbers, then the granted patent was mentioned and three investors made an offer. Note: the source is the Intellectual Property Office's blog, so it may play up the patent.
+
+## Arab pitches (Egypt, not counted in the sample)
+
+Real pitches from Shark Tank Egypt, for examples only. They were not picked at random, so they are not part of any sample count and they add no new factors. Prefer them when the founder or the market is Arab. "Advice" means the source reports what the panel advised, not a stated reason for refusing. Amounts are in Egyptian pounds (EGP).
+
+### Product not convincing
+
+**Not funded**
+
+- [Habu Arts](https://www.dostor.org/4277750): Advice: change the products and hire a professional marketer.
+
+### Hard to scale
+
+**Not funded**
+
+- [Scoopy Scooters](https://www.dostor.org/4297161): The panel feared the scooters would be spread out rather than concentrated in one area, and saw the idea working only inside a small compound.
+- [Helpoo](https://www.youm7.com/7158596): Some investors suggested linking independent tow trucks instead of owning them, to scale more easily; others saw ownership as what protects quality.

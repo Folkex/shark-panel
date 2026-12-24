@@ -75,3 +75,29 @@ Summaries of published pages, not quotations. "(closing investor)" means the obj
 - [Kalam Labs](https://indianstartupnews.com/news/kalam-labs-pitches-near-space-vehicles-at-a-rs-300-crore-valuation-heres-how-aman-gupta-responded-10990934): Aman valued the founders' choice to build deep technology in their own country rather than work abroad; they also have government customers.
 - [Neurapexai](https://newskarnataka.com/entertainment/shark-tank-india-5-aman-gupta-offers-instant-deal-to-13-year-old-founder/21012026/): An openly declared bet on the person: the investor could not judge the model's quality but trusted the founder, and gave what was asked without negotiating.
 - [Two Words Away](https://startuptalky.com/news/shark-tank-india-pratham-mittal-invests-floreal-two-words-away/): Pratham Mittal said the young founders' clarity and seriousness caught his attention more than the ideas themselves.
+
+## Arab pitches (Egypt, not counted in the sample)
+
+Real pitches from Shark Tank Egypt, for examples only. They were not picked at random, so they are not part of any sample count and they add no new factors. Prefer them when the founder or the market is Arab. "Advice" means the source reports what the panel advised, not a stated reason for refusing. Amounts are in Egyptian pounds (EGP).
+
+### Founder or command of the numbers
+
+**Funded**
+
+- [Agrcology](https://www.dostor.org/4296282): The founder's numbers contradicted each other and most of the panel pulled back; one investor stayed and took 50% instead of the 25% offered.
+- [Sporty Pro](https://www.dostor.org/4322411): Ayman Abbas and Abdallah Sallam said the founders had not studied the market or the competitors.
+- [Dajin](https://www.dostor.org/4277080): Advice: get better organised, learn the sector's problems on the ground and analyse the market.
+
+### Risk, complexity or company structure
+
+**Funded**
+
+- [MaWard](https://www.dostor.org/4283132): The cosmetics had no official licences yet. Ayman Abbas took 51% and held back part of the money until they were issued (closing investor).
+- [Makkook AI](https://www.youm7.com/7624110): Investors worried about giving an outside system access to sensitive company data.
+- [Fairclo](https://www.dostor.org/4296308): Advice: watch for customers listing fake goods on the resale marketplace.
+- [Hawk](https://www.youm7.com/7624127): Advice: cut more than 300 products to about 150 to simplify selling and management.
+
+**Not funded**
+
+- [StepInside](https://www.dostor.org/4277750): Advice: focus on one market, or sell the technology instead of running an online shop, and start with Egypt.
+- [Akoub](https://www.dostor.org/4284024): Advice: focus only on pollinating palm trees.

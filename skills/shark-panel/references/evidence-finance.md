@@ -112,3 +112,34 @@ Summaries of published pages, not quotations. "(closing investor)" means the obj
 - [Flush Brush](https://dragonsden.blog.gov.uk/2019/08/11/dragons-den-series-17-episode-1/): Sara Davies had lived the problem with her own child, and asked for a third because the business was still an idea.
 - [One Hundred Group](https://sozai.app/transcript/steven-bartlett-thinks-one-hundred-group-arent-going-transcript/): Bartlett does endurance sports and sees them as the future, and refused 2% until it became 5% with a royalty. Note: this comes from a transcript of the episode itself, the strongest evidence in the UK sample.
 - [Katidhan](https://bizfoc.com/startup-ideas/katidhan-agritech-business-pitch-deck): Ritesh was the only one to make an offer, and split the money between equity and a loan drawn when needed, to reduce the risk.
+
+## Arab pitches (Egypt, not counted in the sample)
+
+Real pitches from Shark Tank Egypt, for examples only. They were not picked at random, so they are not part of any sample count and they add no new factors. Prefer them when the founder or the market is Arab. "Advice" means the source reports what the panel advised, not a stated reason for refusing. Amounts are in Egyptian pounds (EGP).
+
+### Valuation or stake
+
+**Funded**
+
+- [Makkook AI](https://www.youm7.com/7624110): The panel had reservations about an EGP 700 million valuation for factory planning software.
+- [Sporty Pro](https://www.dostor.org/4322411): Mohamed Farouk said the amount asked was high and the profit small (closing investor).
+
+**Not funded**
+
+- [Helpoo](https://www.youm7.com/7158596): The panel called EGP 160 million greatly exaggerated for a roadside service: about 30 times profit, when a traditional service business should be valued on profit, not revenue.
+- [Scoopy Scooters](https://www.dostor.org/4297161): The amount asked, EGP 2.5 million for 5%, was called exaggerated.
+- [Cut X](https://www.dostor.org/4284024): The panel said EGP 6 million was a large amount, and that the founders needed an investor who knows protective fabrics.
+
+**Outcome not confirmed**
+
+- [Tayar](https://www.youm7.com/7177610): Some investors found an EGP 180 million valuation inflated next to net profit, and the report calls it the main obstacle to a deal.
+
+### Price, margin or cost of selling
+
+**Funded**
+
+- [Sporty Pro](https://www.dostor.org/4322411): Mohamed Farouk saw little profit against the amount asked (closing investor).
+
+**Not funded**
+
+- [Scoopy Scooters](https://www.dostor.org/4297161): The profits were considered small.
