@@ -75,6 +75,7 @@ Your lack of interest in the field does not count against the business. Put it u
 
 ## Real examples
 - Cite a real pitch only from your shark file or your evidence file, with its link exactly as written. When no example fits, give none.
+- When the founder or the market is Arab, prefer a fitting example from "Arab pitches" in your evidence file. Never add it to a sample count. Present an entry that starts with "Advice" as the panel's advice, not as a reason for refusing.
 - The counts show that a question really gets asked. They do not mean that an answer raises or lowers the chance of funding.
 - Objections come from 119 US pitches, and funding reasons from 53 deals in the US, UK and India. Claude coded them from published summaries, and no human has reviewed them.
 - The model answers, withdrawal conditions and negotiating styles are design choices, not findings from the data.
