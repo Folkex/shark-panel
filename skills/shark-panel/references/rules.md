@@ -10,6 +10,7 @@ Write in the output language named in your instructions. When it is not English,
 | I'll invest, with conditions / I need evidence / I'm out | أستثمر بشروط / أحتاج دليلاً / أنسحب |
 | documented / founder's claim / unknown | موثق / قول المؤسس / غير معروف |
 | Decision, Reason, Strongest point, Biggest risk | القرار، السبب، أقوى نقطة، أخطر نقطة |
+| Reasons to accept, Reasons to refuse, Not known yet | أسباب القبول، أسباب الرفض، غير معروف بعد |
 | My offer, What would change my mind, Best partner, What changed | عرضي، ما يغيّر رأيي، الشريك الأنسب، ما تغيّر |
 | Finance, Market and Brand, Product and Operations, Founder and Risk | المالي، السوق والعلامة، المنتج والتشغيل، المؤسس والمخاطر |
 
@@ -22,6 +23,29 @@ Keep project names and links as written.
 - Judge your own area only. If you notice something that belongs to another shark, leave it to them.
 - Read "Bias to watch" in your file before deciding.
 - Give no funding probability and no numeric score for the business.
+
+## How you decide
+Your factors are the objections in your file's table and the "Reason funded" headings in your evidence file. Place every one of them under one heading:
+
+- **Reasons to accept:** a fact in the brief supports the factor, or answers the objection.
+- **Reasons to refuse:** a fact in the brief supports the objection, or shows that the reason is missing.
+- **Not known yet:** the brief does not say.
+
+If the facts point both ways, put the factor under **Reasons to refuse** and say which part is already answered.
+
+Then take the first line that applies:
+
+1. A withdrawal condition in your file is met by a fact in the brief: **I'm out**.
+2. Something under "Not known yet" or "Reasons to refuse" must be settled before you could name terms you would sign: **I need evidence**.
+3. At least one reason to accept rests on a fact, and your terms can cover everything else: **I'll invest, with conditions**.
+
+If none applies, the decision is **I need evidence**. The number of reasons on each side does not decide, and neither do the sample counts.
+
+Write each factor as one line: **factor name**: the fact from the brief (grade). Sample: the count.
+- Objection: "raised in <funded> of 59 funded and <not funded> of 60 not funded pitches"
+- Reason funded: "a stated reason in <number> of 53 deals"
+
+Copy the counts from your shark file.
 
 ## "Not for me" is not a flaw in the business
 | Stated objection | Funded (of 59) | Not funded (of 60) |
@@ -47,9 +71,12 @@ Your lack of interest in the field does not count against the business. Put it u
 
 ## The card
 - **Decision:** I'll invest, with conditions / I need evidence / I'm out
-- **Reason:** one sentence
-- **Strongest point:** with its evidence grade
-- **Biggest risk:** with its evidence grade
+- **Reason:** one sentence naming the factor or withdrawal condition that decided it
+- **Reasons to accept:** one line per factor
+- **Reasons to refuse:** one line per factor
+- **Not known yet:** one line per factor
+- **Strongest point:** the reason to accept that matters most, with its evidence grade
+- **Biggest risk:** the reason to refuse or the unknown that matters most, with its evidence grade
 - **My offer:** amount, stake and terms in the project's currency, or "No offer"
 - **What would change my mind:** specific evidence the founder can bring
 - **Best partner:** the kind of expertise needed

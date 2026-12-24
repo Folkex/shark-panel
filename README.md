@@ -32,6 +32,13 @@ flowchart LR
 
 Each shark reaches one of three decisions: **I'll invest, with conditions**, **I need evidence**, or **I'm out**. Every judgment is marked as documented, your own claim, or unknown. Missing information leads to a question, never to a rejection.
 
+## What the report tells you
+
+- **Why each shark would accept or refuse.** Every factor is listed as a reason to accept, a reason to refuse or not known yet, with the fact from your business behind it.
+- **What decided it.** Each shark names the one factor or withdrawal condition behind its decision.
+- **How to turn a "no" around.** Every reason to refuse comes with the evidence that would change it.
+- **How often real investors raised the same point** in the pitches we studied. These counts are context. They do not decide the result or show your chance of funding.
+
 ## Install
 
 You need [Claude Code](https://claude.com/claude-code) and access to this repository.
@@ -86,13 +93,13 @@ The founder and the business in this test are made up. These are the decisions a
 
 Negotiation changed the terms. The Market Shark first tied its money to selling 400 more units. After reading the Product Shark's card, it put the safety test before any money or sales.
 
-[Read the full report (Arabic)](examples/daffaya-report.ar.md)
+[Read the full report (Arabic)](examples/daffaya-report.ar.md). It was written before the accept and refuse breakdown was added.
 
 ## What it can and can't tell you
 
 - **It gives no score or probability of funding.** The data behind it does not prove any factor that predicts a deal.
 - **Decisions can vary.** In a second test on nearly the same facts, the Market Shark asked for evidence instead of investing.
-- **It has not been compared with real investor decisions.** Testing so far covers one made-up business: all three rounds in the original Arabic version, and the first-decision round in this English version.
+- **It has not been compared with real investor decisions.** Testing so far covers one made-up business and one real early-stage project with made-up answers.
 - **It uses more of your plan than a normal chat,** because four agents work through up to three rounds.
 - **It is pitch practice,** not investment or legal advice.
 
