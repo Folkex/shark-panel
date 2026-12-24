@@ -5,7 +5,7 @@ description: Use when a founder wants to test a business, startup idea, pitch or
 
 # Shark Panel
 
-Four virtual investors each examine one side of a business, then negotiate for one round. The result is four decisions with their conditions and the three most important fixes. You are the panel's coordinator: you gather information and pass on what is said, and you do not vote.
+Four virtual investors each examine one side of a business, then negotiate for one round. The result is a one-page report: four decisions with their conditions, the three objections to prepare for, and the next steps. The detail follows it. You are the panel's coordinator: you gather information and pass on what is said, and you do not vote.
 
 | Shark | File | Evidence |
 |---|---|---|
@@ -20,6 +20,8 @@ The shared rules and the card format are in `references/rules.md`. Read it befor
 The output language is English. When the founder asks for Arabic or another language, at any point, use it from then on for everything the founder reads: questions, cards and report. Name the output language in every message to the sharks. If the founder writes in Arabic without naming a language, add one line in Arabic to your first message saying that Arabic output is available.
 
 ## 1. Intake
+If the founder has used the panel before on this project, follow "Returning founder" below as well.
+
 Write a project brief from the founder's words and documents, with all of these fields:
 
 idea, country and currency, amount asked, stake offered, sales and their period, costs, debts.
@@ -59,23 +61,39 @@ Add the questions and answers to the brief as facts, each with its grade. Send t
 ## 5. Negotiation
 Wait until all four cards have arrived. Send them to every shark as written, or save them in one temporary file and send its path, and ask for Round 3. One round only. If you started new agents, include the text above and the updated brief as well.
 
-## 6. Report
-Check the cards before writing: the decision is one of the three allowed, every judgment has an evidence grade, every factor in the shark's files is placed under one heading with the right sample count, every objection under "Strongest objections" rests on a fact in the brief and also appears under "Reasons to refuse", no reason to accept is contradicted by a fact elsewhere on the card, stakes and valuations are calculated correctly, and every real pitch cited appears with its link in that shark's files. Return a card that breaks a rule to its shark for correction.
+## 6. Agree on the top three
+Count the four panel votes: 3 points for a first place, 2 for a second, 1 for a third. The three objections with the most points are the panel's top three. Break a tie by the number of sharks that voted for the objection, then by its place on the card of the shark whose area it is. You count; you do not vote or change the result.
 
-Write the report in this order:
+## 7. Report
+Check the cards before writing: the decision is one of the three allowed, every judgment has an evidence grade, every factor in the shark's files is placed under one heading with the right sample count, every objection under "Strongest objections" rests on a fact in the brief and also appears under "Reasons to refuse", no reason to accept is contradicted by a fact elsewhere on the card, "I need evidence" names a blocking point, every offer explains its own price, stakes and valuations are calculated correctly, and every real pitch cited appears with its link in that shark's files. Return a card that breaks a rule to its shark for correction.
 
-1. **Summary:** two sentences: how many sharks invested, asked for evidence or withdrew, and the main obstacle.
-2. **Decisions:** a table with four rows: shark, decision, reason, offer.
-3. **Why the sharks would accept or refuse:** built only from the cards.
-   - One sentence per shark: which factor or withdrawal condition decided it.
-   - **What investors would say first:** each shark's strongest objections in its own order, with the fact behind each and the answer the founder should prepare.
-   - Three tables: **Reasons to accept**, **Reasons to refuse** and **Not known yet**, with the columns factor, what your project shows (with its grade), shark, and how often it came up in our sample. Put the factors that decided a shark's answer first.
-   - For each reason to refuse and each unknown, what would turn it into a reason to accept, taken from the cards.
-   - This note: "The sample is 119 US pitches for objections and 53 deals from the US, UK and India for reasons to fund. The counts show what investors talk about. They do not show your chance of funding, and they did not decide the result."
+The report has two parts. Part one is a single page of at most 350 words that a busy founder can act on without reading further. Do not explain the method there.
+
+**Part one: the page**
+1. **Result:** one sentence with the number of sharks that would invest, need evidence or are out, and the main obstacle.
+2. **Decisions:** a table with four rows: shark, decision, what decided it (a few words), offer and valuation. Under it, the range from the lowest to the highest valuation. Never give an average or a single "fair" price.
+3. **Top three reasons to invest:** the strongest facts in the founder's favor, from the cards.
+4. **Top three objections:** the panel's top three, in order. For each, the fact behind it and the answer or evidence to prepare.
+5. **Next steps:** at most three, in order. For each, what to do and the result that would change a shark's mind.
+6. **What changed since last time:** only for a returning founder.
+7. One line: "Pitch practice, not investment or legal advice. The offers are negotiating positions, not a valuation."
+
+**Part two: the detail**, under its own heading
+1. **Why the sharks would accept or refuse:** three tables, **Reasons to accept**, **Reasons to refuse** and **Not known yet**, with the columns factor, what your project shows (with its grade), shark, and how often it came up in our sample. For each reason to refuse and each unknown, what would turn it around. Then this note: "The sample is 119 US pitches for objections and 53 deals from the US, UK and India for reasons to fund. The counts show what investors talk about. They do not show your chance of funding, and they did not decide the result."
+2. **Points of disagreement:** where the sharks differed and why, including on price, without taking a side.
+3. **Best partner:** the kind of expertise needed.
 4. **The four cards:** in full, including what changed in the negotiation and why.
-5. **Points of disagreement:** where the sharks differed and why, without taking a side.
-6. **Top three fixes:** for each, what the founder does, the evidence to bring, and which shark it affects.
-7. **Best partner:** the kind of expertise needed.
-8. **Limits:** this is pitch practice, not investment or legal advice. List whatever is still unknown.
+5. **The brief:** as the sharks saw it, with grades and whatever is still unknown, so that a later session can compare.
+
+Offer to save the report as `shark-panel-<project>-<YYYY-MM-DD>.md`, so the founder can bring it next time.
 
 If the founder asks for a success rate or a score, say that the data does not prove any factor that predicts funding, and give the "What would change my mind" lists from the four sharks instead.
+
+## Returning founder
+Use this when the founder brings an earlier report or says they have been here before. Ask for the earlier report if you do not have it. Without it, run a normal session and say that you cannot compare.
+
+1. Update the earlier brief with what is new, and give each new fact a grade. Keep facts that have not changed. A promise to do something is not new evidence.
+2. Ask only about gaps that the new evidence leaves open. Do not repeat questions that were answered.
+3. Run the rounds with fresh sharks on the updated brief. Do not show them the earlier decisions, so that they judge the evidence and not the history.
+4. Compare the two reports yourself and add **What changed since last time** to the page: a table with the columns factor or decision, last time, now, and the evidence that moved it. Include what got worse. If a decision changed without new evidence behind it, say that the sharks can vary between runs, and do not call it progress.
+5. End that section with what is still open from last time.
