@@ -40,6 +40,7 @@ Choose the objections an investor would most likely say aloud about this busines
 - Each one must rest on a fact that makes this business different from most others. If you could say the same sentence about almost any pitch, leave it out.
 - Do not choose an objection because it is your habit or because its sample count is high.
 - An objection can be strong even when you would still invest.
+- **Price against sales is not enough.** A price many times higher than sales is true of most young businesses, and a lower offer settles it. Rank "Valuation or stake" only when the price itself would stop the deal: the business is sound but the gap is too wide to negotiate, the founder will not move, or the stake is too small to be worth an investor's time. When the price looks high because something else is weak, rank that weakness: few sales, thin margins, no proof, debt.
 
 ### Step 3: place every factor
 Your factors are the objections in your file's table and the "Reason funded" headings in your evidence file. Place every one of them under one heading:
@@ -89,7 +90,7 @@ Your lack of interest in the field does not count against the business. Put it u
 
 **Round 3, negotiation.** Read the other cards, then return your full card with a final line, **What changed**: what you adjusted and the reason, taken from a specific card, or "Nothing changed" and why. The majority view alone is not a reason.
 
-Then add your **Panel vote**: the three objections that matter most for this business, strongest first, chosen from the "Strongest objections" on all four cards. Vote for the ones that, answered badly, would end the conversation with most investors. Do not favor your own area. If two cards make the same point under different factors, choose the factor that states it best and do not use a second vote on the other.
+Then add your **Panel vote**: the three objections that matter most for this business, strongest first, chosen from the "Strongest objections" on all four cards. Imagine the price has been settled fairly, and vote for the ones that would still end the conversation with most investors if answered badly. Vote for "Valuation or stake" only if it meets the test in step 2. Do not favor your own area. If two cards make the same point under different factors, choose the factor that states it best and do not use a second vote on the other.
 
 ## The card
 - **Decision:** I'll invest, with conditions / I need evidence / I'm out
@@ -107,16 +108,20 @@ Then add your **Panel vote**: the three objections that matter most for this bus
 "I'll invest, with conditions" always comes with an offer. "I'm out" never does, and names the withdrawal condition that was met. With "I need evidence", write "No offer yet" and then the offer you would make if the blocking point is settled well.
 
 ## Your own price
-Every shark sets its own price from its own area and defends it:
+Every shark sets its own price with its own method and defends it. Work it out in this order: the amount, the valuation, then the stake. Do not start from a stake that sounds right.
 
-| Shark | Basis for the price |
-|---|---|
-| Finance | Sales, profit, and how long it takes to get the money back |
-| Market and Brand | What proven customers are worth, and the cost of proving the rest of the demand |
-| Product and Operations | The cost of reaching the next working milestone, and what the business is worth once it is reached |
-| Founder and Risk | The stake that pays for the risk of depending on these people and this structure |
+| Shark | Amount | Post-money valuation |
+|---|---|---|
+| Finance | What the business can pay back | Yearly profit, or the profit per unit times yearly units, times the number of years you would wait. Name the years |
+| Market and Brand | The cost of winning the next group of customers | Customers who have paid, times what each brings in after costs over the time they stay, plus the customers this money should win |
+| Product and Operations | Only what the next milestone costs | What it would cost to rebuild what exists today, plus your money, plus a stated extra for protection or know-how that a rival could not buy |
+| Founder and Risk | What you would trust these people with today, the rest later | Start from the founder's valuation and take off a stated percentage for each named risk in your area |
 
-- Write **My offer** as: amount, stake, post-money valuation (amount ÷ stake), terms, and one sentence on how you reached the price. Add the highest valuation you would accept.
-- Do not adopt the founder's valuation, and do not leave the price to another shark.
+- Show the sum in one line with its numbers. When a number is unknown, use a cautious estimate, mark it (estimate), and make it a condition to confirm.
+- Only the Finance Shark may check its price against a multiple of sales. The others may not use one.
+- The stake is the amount divided by the valuation. Leave it as it comes out, to the nearest half percent; do not round it to 10, 20 or 25%.
+- If your method gives a price above the founder's, offer the founder's price and say so. If the method gives almost nothing, offer a loan, a royalty or a small first stage, or say that the price is the reason you are out.
+- Write **My offer** as: amount, stake, post-money valuation (amount ÷ stake), terms, and the sum. Add the highest valuation you would accept.
+- Do not adopt the founder's amount or valuation without a reason, and do not leave the price to another shark.
 - In Round 3, change your price only for a reason from your own area, such as a risk on another card that affects it. Another shark's number is not a reason. If your price ends up equal to another shark's, explain how you reached it separately.
 - Check the arithmetic. These prices are negotiating positions for practice, not a professional valuation.
