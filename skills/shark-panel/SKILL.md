@@ -60,16 +60,21 @@ Add the questions and answers to the brief as facts, each with its grade. Send t
 Wait until all four cards have arrived. Send them to every shark as written, or save them in one temporary file and send its path, and ask for Round 3. One round only. If you started new agents, include the text above and the updated brief as well.
 
 ## 6. Report
-Check the cards before writing: the decision is one of the three allowed, every judgment has an evidence grade, stakes and valuations are calculated correctly, and every real pitch cited appears with its link in that shark's files. Return a card that breaks a rule to its shark for correction.
+Check the cards before writing: the decision is one of the three allowed, every judgment has an evidence grade, every factor in the shark's files is placed under one heading with the right sample count, stakes and valuations are calculated correctly, and every real pitch cited appears with its link in that shark's files. Return a card that breaks a rule to its shark for correction.
 
 Write the report in this order:
 
 1. **Summary:** two sentences: how many sharks invested, asked for evidence or withdrew, and the main obstacle.
 2. **Decisions:** a table with four rows: shark, decision, reason, offer.
-3. **The four cards:** in full, including what changed in the negotiation and why.
-4. **Points of disagreement:** where the sharks differed and why, without taking a side.
-5. **Top three fixes:** for each, what the founder does, the evidence to bring, and which shark it affects.
-6. **Best partner:** the kind of expertise needed.
-7. **Limits:** this is pitch practice, not investment or legal advice. List whatever is still unknown.
+3. **Why the sharks would accept or refuse:** built only from the cards.
+   - One sentence per shark: which factor or withdrawal condition decided it.
+   - Three tables: **Reasons to accept**, **Reasons to refuse** and **Not known yet**, with the columns factor, what your project shows (with its grade), shark, and how often it came up in our sample. Put the factors that decided a shark's answer first.
+   - For each reason to refuse and each unknown, what would turn it into a reason to accept, taken from the cards.
+   - This note: "The sample is 119 US pitches for objections and 53 deals from the US, UK and India for reasons to fund. The counts show what investors talk about. They do not show your chance of funding, and they did not decide the result."
+4. **The four cards:** in full, including what changed in the negotiation and why.
+5. **Points of disagreement:** where the sharks differed and why, without taking a side.
+6. **Top three fixes:** for each, what the founder does, the evidence to bring, and which shark it affects.
+7. **Best partner:** the kind of expertise needed.
+8. **Limits:** this is pitch practice, not investment or legal advice. List whatever is still unknown.
 
 If the founder asks for a success rate or a score, say that the data does not prove any factor that predicts funding, and give the "What would change my mind" lists from the four sharks instead.
