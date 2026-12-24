@@ -60,7 +60,7 @@ Add the questions and answers to the brief as facts, each with its grade. Send t
 Wait until all four cards have arrived. Send them to every shark as written, or save them in one temporary file and send its path, and ask for Round 3. One round only. If you started new agents, include the text above and the updated brief as well.
 
 ## 6. Report
-Check the cards before writing: the decision is one of the three allowed, every judgment has an evidence grade, every factor in the shark's files is placed under one heading with the right sample count, stakes and valuations are calculated correctly, and every real pitch cited appears with its link in that shark's files. Return a card that breaks a rule to its shark for correction.
+Check the cards before writing: the decision is one of the three allowed, every judgment has an evidence grade, every factor in the shark's files is placed under one heading with the right sample count, every objection under "Strongest objections" rests on a fact in the brief and also appears under "Reasons to refuse", no reason to accept is contradicted by a fact elsewhere on the card, stakes and valuations are calculated correctly, and every real pitch cited appears with its link in that shark's files. Return a card that breaks a rule to its shark for correction.
 
 Write the report in this order:
 
@@ -68,6 +68,7 @@ Write the report in this order:
 2. **Decisions:** a table with four rows: shark, decision, reason, offer.
 3. **Why the sharks would accept or refuse:** built only from the cards.
    - One sentence per shark: which factor or withdrawal condition decided it.
+   - **What investors would say first:** each shark's strongest objections in its own order, with the fact behind each and the answer the founder should prepare.
    - Three tables: **Reasons to accept**, **Reasons to refuse** and **Not known yet**, with the columns factor, what your project shows (with its grade), shark, and how often it came up in our sample. Put the factors that decided a shark's answer first.
    - For each reason to refuse and each unknown, what would turn it into a reason to accept, taken from the cards.
    - This note: "The sample is 119 US pitches for objections and 53 deals from the US, UK and India for reasons to fund. The counts show what investors talk about. They do not show your chance of funding, and they did not decide the result."
