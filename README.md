@@ -35,6 +35,7 @@ Each shark reaches one of three decisions: **I'll invest, with conditions**, **I
 ## What the report tells you
 
 - **Why each shark would accept or refuse.** Every factor is listed as a reason to accept, a reason to refuse or not known yet, with the fact from your business behind it.
+- **What investors would say first.** Each shark ranks its strongest objections before it lists any strength, so you can prepare the answers.
 - **What decided it.** Each shark names the one factor or withdrawal condition behind its decision.
 - **How to turn a "no" around.** Every reason to refuse comes with the evidence that would change it.
 - **How often real investors raised the same point** in the pitches we studied. These counts are context. They do not decide the result or show your chance of funding.
@@ -99,7 +100,7 @@ Negotiation changed the terms. The Market Shark first tied its money to selling 
 
 - **It gives no score or probability of funding.** The data behind it does not prove any factor that predicts a deal.
 - **Decisions can vary.** In a second test on nearly the same facts, the Market Shark asked for evidence instead of investing.
-- **It has not been compared with real investor decisions.** Testing so far covers one made-up business and one real early-stage project with made-up answers.
+- **It is not proven to think like real investors.** In a [test on ten real pitches](docs/real-pitch-test.md) with names hidden, the sharks raised 23 of the 26 objections the investors raised, but they also raised 46 others. On the five pitches no shark recognised, they did little better than chance.
 - **It uses more of your plan than a normal chat,** because four agents work through up to three rounds.
 - **It is pitch practice,** not investment or legal advice.
 
@@ -113,6 +114,7 @@ skills/shark-panel/
     shark-*.md                mindset, questions and limits of each shark
     evidence-*.md             real pitches each shark may cite, with links
 docs/evidence.md              how the evidence was gathered, and its limits
+docs/real-pitch-test.md       test against real investor objections
 docs/design.ar.md             the approved design (Arabic)
 examples/                     a full sample report (Arabic)
 ```
