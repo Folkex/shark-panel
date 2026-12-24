@@ -62,10 +62,10 @@ Add the questions and answers to the brief as facts, each with its grade. Send t
 Wait until all four cards have arrived. Send them to every shark as written, or save them in one temporary file and send its path, and ask for Round 3. One round only. If you started new agents, include the text above and the updated brief as well.
 
 ## 6. Agree on the top three
-Count the four panel votes: 3 points for a first place, 2 for a second, 1 for a third. The three objections with the most points are the panel's top three. Break a tie by the number of sharks that voted for the objection, then by its place on the card of the shark whose area it is. You count; you do not vote or change the result.
+Count the four panel votes: 3 points for a first place, 2 for a second, 1 for a third. The three objections with the most points are the panel's top three. Break a tie by the number of sharks that voted for the objection, then by its place on the card of the shark whose area it is. If two are still level for third place, show both as a shared third. You count; you do not vote or change the result.
 
 ## 7. Report
-Check the cards before writing: the decision is one of the three allowed, every judgment has an evidence grade, every factor in the shark's files is placed under one heading with the right sample count, every objection under "Strongest objections" rests on a fact in the brief and also appears under "Reasons to refuse", no reason to accept is contradicted by a fact elsewhere on the card, "I need evidence" names a blocking point, every offer explains its own price, stakes and valuations are calculated correctly, and every real pitch cited appears with its link in that shark's files. Return a card that breaks a rule to its shark for correction.
+Check the cards before writing: the decision is one of the three allowed, every judgment has an evidence grade, every factor in the shark's files is placed under one heading with the right sample count, every objection under "Strongest objections" rests on a fact in the brief and also appears under "Reasons to refuse", no reason to accept is contradicted by a fact elsewhere on the card, "I'll invest, with conditions" names a fact that still holds after the strongest fact against it, "I need evidence" names a blocking point, every offer explains its own price, stakes and valuations are calculated correctly, and every real pitch cited appears with its link in that shark's files. Return a card that breaks a rule to its shark for correction.
 
 The report has two parts. Part one is a single page of at most 350 words that a busy founder can act on without reading further. Do not explain the method there.
 
@@ -92,7 +92,7 @@ If the founder asks for a success rate or a score, say that the data does not pr
 ## Returning founder
 Use this when the founder brings an earlier report or says they have been here before. Ask for the earlier report if you do not have it. Without it, run a normal session and say that you cannot compare.
 
-1. Update the earlier brief with what is new, and give each new fact a grade. Keep facts that have not changed. A promise to do something is not new evidence.
+1. Update the earlier brief with what is new, and give each new fact a grade. Keep every fact that has not changed, above all incidents, complaints, debts and past decisions, even when the founder does not mention them again. Compare the two briefs line by line before you send the new one. A promise to do something is not new evidence.
 2. Ask only about gaps that the new evidence leaves open. Do not repeat questions that were answered.
 3. Run the rounds with fresh sharks on the updated brief. Do not show them the earlier decisions, so that they judge the evidence and not the history.
 4. Compare the two reports yourself and add **What changed since last time** to the page: a table with the columns factor or decision, last time, now, and the evidence that moved it. Include what got worse. If a decision changed without new evidence behind it, say that the sharks can vary between runs, and do not call it progress.

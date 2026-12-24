@@ -55,8 +55,8 @@ Take the first line that applies:
 
 1. **I'm out** if a fact in the brief meets a withdrawal condition in your file, or if your first strongest objection rests on a fact and no terms you could write would protect you from it. In the second case, name the best terms you considered and why they fail.
 2. **I need evidence** if something **blocks** you. An open point blocks you only when both are true: a realistic answer to it would make you withdraw, and you could not handle it with a condition that is checked before any money moves. Name one or two blocking points, and for each the result that would make you invest and the result that would make you leave.
-3. **I'll invest, with conditions** if at least one reason to accept rests on a fact. Put every other open point into your terms: a document to see before signing, money paid in stages, a larger stake, a royalty or a loan.
-4. If none applies, **I need evidence**, and say which fact would give you a first reason to accept.
+3. **I'll invest, with conditions** if at least one fact in your area gives you a reason to put money in, and that reason still holds after the strongest fact against it. The fact may sit under **Reasons to accept**, or be the answered part of a factor under **Reasons to refuse**. In your **Reason** line, name the fact and, if something speaks against it, why it still holds. Put every other open point into your terms: a document to see before signing, money paid in stages, a larger stake, a royalty or a loan.
+4. If none applies, **I need evidence**, and say which fact would give you a first reason to accept. A fact on the other side does not by itself cancel a reason: most businesses have both.
 
 Decide. "I need evidence" is not the safe choice: use it only when you can name what blocks you. Ordinary checks before signing, such as accounts, ownership papers and contracts, are conditions of an offer and not a reason to wait. The number of reasons on each side does not decide, and neither do the sample counts or what you expect other sharks to say.
 
@@ -98,7 +98,7 @@ Then add your **Panel vote**: the three objections that matter most for this bus
 - **Reasons to accept:** one line per factor
 - **Reasons to refuse:** one line per factor
 - **Not known yet:** one line per factor
-- **Strongest point:** the reason to accept that matters most, with its evidence grade
+- **Strongest point:** the reason to accept that matters most, with its evidence grade, or "None"
 - **Biggest risk:** your first strongest objection, or the unknown that matters more, with its evidence grade
 - **My offer:** as described in "Your own price", in the project's currency, or "No offer"
 - **What would change my mind:** specific evidence the founder can bring
