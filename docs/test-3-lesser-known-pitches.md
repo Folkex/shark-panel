@@ -1,3 +1,5 @@
+> The valuation and price faults found here were fixed and tested again in [test-4-valuation-and-prices.md](test-4-valuation-and-prices.md).
+
 # Test 3: does the panel name the right objections?
 
 24 December 2026. 31 lesser-known US pitches, names hidden. The rules, the plan and the real objections were locked before any shark answered.

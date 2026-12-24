@@ -1,34 +1,41 @@
-# ColdLine: shark panel report
+# Shark panel report: ColdLine
 
 *A sample. The business and founder are made up.*
 
-**Result:** All four sharks would invest with conditions; none needs more evidence first and none is out. The main obstacle is powder descaler at about $20 a dose against your $64 cartridge.
+**Result:** All four sharks would invest, with conditions. The main obstacle: you depend on three distributors, whose ban on rival cartridges ends in two years.
+
+## Decisions
 
 | Shark | Decision | What decided it | Offer and valuation |
 |---|---|---|---|
-| Finance | I'll invest, with conditions | High profit margin | $500,000 for 15%, $3.33 million |
-| Market and Brand | I'll invest, with conditions | Proven repeat sales | $500,000 for 14%, $3.57 million |
-| Product and Operations | I'll invest, with conditions | Customers keep the product | $500,000 for 13%, $3.85 million |
-| Founder and Risk | I'll invest, with conditions | Experienced, full-time founders | $500,000 for 14%, $3.57 million |
+| Finance | I'll invest, with conditions | Profit margin | $500,000 for 13%, $3.85M |
+| Market and Brand | I'll invest, with conditions | Proven sales | $312,000 for 7.5%, $4.16M |
+| Product and Operations | I'll invest, with conditions | The product itself | $375,000 for 9.5%, $3.95M |
+| Founder and Risk | I'll invest, with conditions | The founders | $500,000 for 14%, $3.57M |
 
-Range: $3.33 to $3.85 million. You asked for $4.17 million.
+Valuations run from $3.57M to $4.16M. The highest counts three years of customer income, capped at your price. The lowest takes 15% off your price for distributor dependence and an oversized stock budget.
 
-**Top three reasons to invest**
-1. 10,400 restaurants subscribe, and 89% of those active a year ago still do.
-2. Each $64 cartridge costs $17 landed, and you made $780,000 before tax.
-3. Sales rose from $2.3 million to $4.1 million, with no debt.
+## Top three reasons to invest
+1. $780,000 profit before tax, with no debt.
+2. 89% of last year's customers are still active.
+3. Each $64 cartridge leaves $29 after product, commission and delivery, so the $71 cost of winning a customer returns in five months.
 
-**Top three objections**
-1. **Powder is cheaper.** Your valve patent doesn't stop a restaurant from choosing it. Prepare a yearly cost comparison.
-2. **Your numbers don't obviously add up.** 10,400 restaurants × 6 cartridges × $64 is $3.99 million, below your reported $4.1 million. Prepare a reconciliation.
-3. **Three distributors control your access to customers.** They may lose service income to your product. Prepare their exit clauses and what they earn from service.
+## Top three objections
+1. **Strong competition or easy to copy:** nothing stops an ice machine maker from entering. Prepare signed renewals and what your valve patent blocks.
+2. **Price, margin or cost of selling:** $5 more commission per cartridge would cost about 41% of profit. Prepare the commission clauses.
+3. **Limited market or doubtful demand:** only 200 of 10,400 customers asked for your next product. Prepare a count of restaurants still to reach.
 
-**Next steps**
-1. **Reconcile sales, customers and cartridges shipped by month, and explain the $2.2 million of other costs.** If profit holds near $780,000, the sharks' prices stand; if it falls, Finance and Founder cut theirs.
-2. **Test against both powders, and collect cancellation reasons.** If few restaurants leave for powder, Finance drops its first objection and Market improves its price.
-3. **Sign one new distributor, and check exit terms in the current three agreements.** A signature brings most of the staged money closer. An easy exit with freedom to sell a rival cartridge would make Product leave.
+## Your price
+Your $4.17M sits just above the $3.57M to $4.16M offered. Defend it as 5.3 times last year's profit.
+
+## Next steps
+1. **Match sales to subscriptions.** $4.1M implies about 10,700 full-year customers; you have 10,400 after fast growth. Without an explanation, Founder will not sign.
+2. **Renew one distributor at today's commission.** Finance's and Founder's final payments require it. Done before signing, it could raise Founder's valuation to $3.96M.
+3. **Turn both letters of intent into contracts.** All four sharks' later payments depend on new distributors.
 
 Pitch practice, not investment or legal advice. The offers are negotiating positions, not a valuation.
+
+---
 
 # The detail
 
@@ -38,298 +45,246 @@ Pitch practice, not investment or legal advice. The offers are negotiating posit
 
 | Factor | What your project shows | Shark | How often it came up in our sample |
 |---|---|---|---|
-| Debt or losses (answered) | No debt beyond normal supplier terms; $780,000 profit before tax (documented) | Finance | Raised in 0 of 59 funded and 8 of 60 not funded pitches |
-| Profit margin | $47 left per cartridge after landed cost, about 73%; pre-tax profit about 19% of sales (documented) | Finance | A stated reason in 3 of 53 deals |
-| Terms that reduced the risk | You will discuss price and structure (founder's claim); no lenders ahead of an investor (documented) | Finance | A stated reason in 9 of 53 deals |
-| Proven sales | 10,400 paying restaurants, 89% retention, about $282 a year from each after product cost (documented) | Market and Brand | A stated reason in 5 of 53 deals |
-| Market opportunity | A self-service swap replaces a $180 to $250 technician visit (founder's claim); sales up about 78% (documented) | Market and Brand | A stated reason in 12 of 53 deals |
-| Major contract or customer | Three-year agreements with three distributors; largest customer is only 6% of sales (documented) | Market and Brand | A stated reason in 3 of 53 deals |
-| The product itself | A two-minute swap instead of a technician visit (founder's claim); 89% of customers stay (documented) | Product and Operations | A stated reason in 9 of 53 deals |
-| Protection or proprietary technology | Granted US patent on the valve, owned by the company, valid until 2039 (documented). It protects the valve, not descaling in general | Product and Operations | A stated reason in 3 of 53 deals |
-| Too early to invest (answered) | $4.1 million in sales, independent lab certification, a second approved supplier (documented) | Product and Operations | Raised in 5 of 59 funded and 9 of 60 not funded pitches |
-| The founder | Two full-time founders; 11 years running service for an ice machine distributor, and operations at a packaging firm (documented) | Founder and Risk | A stated reason in 13 of 53 deals |
+| Valuation or stake | You ask 5.3 times yearly profit, based on accounts signed by an outside accountant (documented). You are open on price (founder's claim) | Finance | Raised in 13 of 59 funded and 19 of 60 not funded pitches |
+| Debt or losses | Profitable, with no debt beyond normal supplier terms (documented) | Finance | Raised in 0 of 59 funded and 8 of 60 not funded pitches |
+| Profit margin | $29 of $64, about 45%, is left after product, commission and delivery (documented) | Finance | A stated reason in 3 of 53 deals |
+| Terms that reduced the risk | You will discuss structure (founder's claim), and stock can be paid for in stages | Finance | A stated reason in 9 of 53 deals |
+| Weak or unproven sales | Answered: sales rose 78%, from $2.3 million to $4.1 million (documented) | Market and Brand | Raised in 7 of 59 funded and 12 of 60 not funded pitches |
+| Proven sales | 10,400 subscribers, 89% still active after a year, $71 to win one (documented) | Market and Brand | A stated reason in 5 of 53 deals |
+| Market opportunity | Restaurants pay about $384 a year for six cartridges (documented). A technician costs $180 to $250 a visit (founder's claim) | Market and Brand | A stated reason in 12 of 53 deals |
+| The product itself | A two-minute swap replaces a technician visit (founder's claim). It is lab certified, and 89% of customers stayed (documented) | Product and Operations | A stated reason in 9 of 53 deals |
+| Too early to invest | Answered: 10,400 customers, a contract manufacturer and an approved second supplier (documented) | Product and Operations | Raised in 5 of 59 funded and 9 of 60 not funded pitches |
+| The founder | Two full-time founders with matching backgrounds, who own 100% (documented) and named a real weakness (founder's claim) | Founder and Risk | A stated reason in 13 of 53 deals |
 
 ### Reasons to refuse
 
 | Factor | What your project shows | Shark | How often it came up in our sample | What would turn it around |
 |---|---|---|---|---|
-| Strong competition or easy to copy | Powder at about $20 a dose (founder's claim); the valve patent does not block it (documented). Partly answered by 89% retention | Market and Brand | Raised in 11 of 59 funded and 16 of 60 not funded pitches | A yearly cost comparison at the real number of doses, and records showing few customers leave for powder |
-| Price, margin or cost of selling | $384 per restaurant a year (documented) against a cheaper powder (founder's claim). Partly answered by the margin and the $71 cost of winning a customer | Finance | Raised in 14 of 59 funded and 15 of 60 not funded pitches | Cancellation reasons showing few restaurants leave for powder |
-| Product not convincing | Powder costs less per dose (founder's claim). Existing customers stay (documented); whether the next ones will pay the difference is open | Product and Operations | Raised in 9 of 59 funded and 14 of 60 not funded pitches | A side-by-side test against both powders: doses, scale removed, staff time and downtime |
-| Founder or command of the numbers | Customers × usage × price gives $3.99 million, against $4.1 million reported (inputs documented, cause unknown). Partly answered by the outside accountant's signature | Founder and Risk | Raised in 9 of 59 funded and 20 of 60 not funded pitches | A one-page reconciliation of customers, cartridges shipped and sales, checked against the accounts |
-| Weak or unproven sales | Mostly answered by $4.1 million in sales (documented). The same $3.99 million gap leaves open whether something else was sold or growth has slowed (unknown) | Market and Brand | Raised in 7 of 59 funded and 12 of 60 not funded pitches | New customers, cancellations and sales by month and by distributor |
-| Risk, complexity or company structure | Three distributors on three-year agreements, plus trade shows, bring in nearly all customers (documented) | Founder and Risk | Raised in 4 of 59 funded and 9 of 60 not funded pitches | Sales by distributor showing none dominates, renewal rights, and proof that refills earn distributors more than they lose in service visits |
-| Hard to scale | Growth relies on those distributors; the next two have signed only letters of intent (documented). Production has room: 45% of capacity used (documented) | Product and Operations | Raised in 10 of 59 funded and 6 of 60 not funded pitches | A signed agreement with a new distributor |
-| Limited market or doubtful demand | Demand is proven where a distributor introduces the product, not beyond it (documented) | Market and Brand | Raised in 17 of 59 funded and 15 of 60 not funded pitches | First orders from a new distributor |
-| Valuation or stake | $4.17 million is about 5.3 times pre-tax profit; 12% takes over five years to match $500,000 at today's profit (calculated from documented figures) | Finance | Raised in 13 of 59 funded and 19 of 60 not funded pitches | A clean cost breakdown showing profit rising faster than sales |
+| Strong competition or easy to copy | Nothing stops a machine maker from entering (founder's claim). The ban on rival cartridges has two years left. Partly answered by a valve patent valid until 2039 (documented) | Market and Brand | Raised in 11 of 59 funded and 16 of 60 not funded pitches | Distributor agreements renewed beyond two years |
+| Price, margin or cost of selling | $18 of each $64 goes to commission and delivery (documented), and three distributors could ask for more. Partly answered by today's margin | Finance | Raised in 14 of 59 funded and 15 of 60 not funded pitches | Commissions fixed in writing beyond the next two years, or a direct shop that wins customers near $71 |
+| Limited market or doubtful demand | One consumable for one machine, and about 200 of 10,400 customers asked for the next product (founder's claim). Partly answered by renewals (documented) | Market and Brand | Raised in 17 of 59 funded and 15 of 60 not funded pitches | A count of the restaurants you can still reach, and paid pre-orders for the filter |
+| Major contract or customer | Three supply agreements with two years left bring in nearly all customers, along with trade shows. Partly answered by two letters of intent and no customer above 6% of sales (documented) | Market and Brand | A stated reason in 3 of 53 deals | A renewal, and a first paid order from a new distributor |
+| Hard to scale | Growth runs through three distributors (documented). Ten times the volume needs a second line at about $300,000 (founder's claim). Partly answered by a manufacturer at 45% of capacity (documented) | Product and Operations | Raised in 10 of 59 funded and 6 of 60 not funded pitches | A distributor extension, repeat orders in the direct shop, and a written price for the second line |
+| Product not convincing | Against powder it saves time, not money (founder's claim). Partly answered by 89% of customers staying (documented) | Product and Operations | Raised in 9 of 59 funded and 14 of 60 not funded pitches | A side-by-side test against powder that shows the downtime saved |
+| Protection or proprietary technology | The patent covers the valve (documented), and a machine maker could use another method (founder's claim). Partly answered: it is granted and company-owned, with a signed waiver (documented) | Product and Operations | A stated reason in 3 of 53 deals | The patent file, with a plain account of what it does and does not block |
+| Risk, complexity or company structure | The main route to new customers rests on agreements that end in two years. Partly answered by ownership papers, certification and insurance (documented) | Founder and Risk | Raised in 4 of 59 funded and 9 of 60 not funded pitches | A signed renewal, and exit clauses that do not allow a short-notice departure |
+| Founder or command of the numbers | $380,000 buys about 22,350 cartridges, but your forecast needs 15,000 (plan is founder's claim). Sales and customer numbers do not quite match. Partly answered by signed accounts (documented) | Founder and Risk | Raised in 9 of 59 funded and 20 of 60 not funded pitches | A corrected stock budget, and one page that matches sales to cartridges shipped |
 
 ### Not known yet
 
 | Factor | What your project shows | Shark | How often it came up in our sample | What would turn it around |
 |---|---|---|---|---|
-| Name, brand or packaging | Whether a restaurant manager understands "ColdLine" without a distributor explaining it (unknown) | Market and Brand | Raised in 4 of 59 funded and 7 of 60 not funded pitches | A test of the name and packaging with managers who have never seen the product |
-
-These details are also unknown. They are not separate factors, so they have no sample count:
-
-| Open detail | Shark | What would settle it |
-|---|---|---|
-| How many powder doses match one cartridge | Finance; Market and Brand; Product and Operations | The side-by-side test |
-| What makes up the roughly $2.2 million between product margin and profit, including commission, shipping and founder pay | Finance; Founder and Risk; Market and Brand | A cost breakdown with founder pay at a market rate |
-| Whether the three distributors earn from service visits | Founder and Risk; Product and Operations; Market and Brand | A statement from each distributor |
-| Exit, renewal, change-of-ownership and rival-product clauses | Founder and Risk; Product and Operations; Finance | The three agreements |
-| Profit by distributor | Finance | A breakdown for each distributor |
-| Cartridges actually shipped per restaurant | Product and Operations | Monthly shipping records |
-| The second supplier's capacity and lead time | Product and Operations | Written confirmation from the supplier |
-| Insurance limit, founder vesting and any shareholder agreement | Founder and Risk | The documents themselves |
+| Name, brand or packaging | The name is a registered trademark (documented). Whether a restaurant manager understands it without explanation is unknown | Market and Brand | Raised in 4 of 59 funded and 7 of 60 not funded pitches | A quick test of the name and packaging with restaurant managers who do not know you |
 
 The sample is 119 US pitches for objections and 53 deals from the US, UK and India for reasons to fund. The counts show what investors talk about. They do not show your chance of funding, and they did not decide the result.
 
 ## 2. Points of disagreement
-
-**Price.** Each shark priced a different thing:
-
-| Shark | Offer | Basis | Highest valuation it would accept |
-|---|---|---|---|
-| Finance | 15%, $3.33 million | About 4.3 times pre-tax profit | $3.9 million, with a $1 royalty per cartridge from closing until $250,000 is repaid |
-| Market and Brand | 14%, $3.57 million | $353 for each current customer, less the cost of winning 1,000 more | $4.0 million, if both new distributors sign before closing and the $282 per customer holds |
-| Product and Operations | 13%, $3.85 million | One times expected sales with two new distributors, less 30% for risk | $4.0 million, if a new distributor signs before closing and usage of six cartridges is confirmed |
-| Founder and Risk | 14%, $3.57 million | Six times the profit left if one of three distributors left, plus the investment | $4.0 million, if the agreements are hard to exit, the numbers reconcile and profit holds |
-
-Market and Founder reached the same 14% separately. No shark would accept your $4.17 million as it stands.
-
-**What the powder problem is.** Finance sees a price that is easy to question when a restaurant cuts costs. Market sees a rival the patent does not block. Product sees a benefit still to be proven to the next customers.
-
-**What the distributor problem is.** Founder and Risk sees a conflict of interest and an exit risk. Product sees a limit on growth. Market sees demand not yet proven outside this channel. Finance sees profit that could leave, and asks for a royalty only if that happens.
-
-**When the second payment is due.** Finance and Founder wait for one new distributor to sign; Founder also wants 12 months' notice from the current three. Product wants a signature and 1,000 active restaurants from that distributor. Market wants one signature before closing, then 1,000 subscribers.
-
-**How serious the sales gap is.** Founder and Risk ranks it among its strongest objections. Finance treats it as a check before signing, and Market as one open part of sales that are mostly proven. All four still gave it a vote.
-
-**The panel vote**
-
-| Objection | Finance | Market | Product | Founder | Points | Sharks |
-|---|---|---|---|---|---|---|
-| Strong competition or easy to copy | 3 | 3 | 3 | 3 | 12 | 4 |
-| Founder or command of the numbers | 1 | 1 | 1 | 1 | 4 | 4 |
-| Risk, complexity or company structure | 2 | – | 2 | – | 4 | 2 |
-| Hard to scale | – | 2 | – | 2 | 4 | 2 |
-
-The last three tie on points, and the number of sharks puts the sales gap second. The other two remain level even after the last tie-break, because each is first on its own shark's card. Both rest on the same dependence on three distributors, so the page shows them together in third place. If the two are read as one objection, it has 8 points from four sharks and would rank second.
+- **Price.** Each shark reached its number in a different way:
+  - Finance counts five years of today's profit.
+  - Market and Brand counts what customers bring in over three years, before wages and overheads. That came to about $5.9 million, so it offers your price.
+  - Product and Operations adds up the cost of rebuilding the business, its own money, and two years of profit for the patent and distributors.
+  - Founder and Risk starts from your price and takes off 10% for distributor dependence and 5% for the stock budget.
+- **How much money you need.** Finance and Founder and Risk offer the full $500,000, but hold back $125,000. Product and Operations leaves that $125,000 out, because the forecast needs only $255,000 of stock. Market and Brand funds no stock at all and pays only for winning customers and the sales lead.
+- **What the distributor problem really is.** All four see it. Finance fears higher commissions, Market and Brand fears a rival cartridge, Product and Operations sees a limit on growth, and Founder and Risk sees one partner's decision closing the main route.
+- **Whether a renewal must come before the money.** Finance and Founder and Risk hold their last payment until one current distributor renews without a higher commission. Market and Brand and Product and Operations ask only that renewal talks start, and tie their later payments to the new distributors. Market and Brand also wants 200 restaurants won through the direct shop.
+- **Which objection comes second.** The panel agreed on what comes first. Second and third place were level on points and on number of votes. Price and margin came second because it stands first on the Finance card, while limited market stands second on the Market and Brand card. Prepare for both equally.
 
 ## 3. Best partner
-
-Someone who has sold recurring supplies through restaurant equipment distributors, and who can open direct accounts with restaurant chains beyond your current three distributors.
+An investor with contacts at restaurant chains and food service distributors, who can open routes beyond your current three. Contacts at ice machine makers would also help, since that is where the sharks expect a rival to come from.
 
 ## 4. The four cards
-
-### Finance Shark: ColdLine, Round 3
-
-- **Decision:** I'll invest, with conditions
-- **Reason:** The profit margin decided it: a $64 cartridge costs $17 landed, and the company made $780,000 before tax on $4.1 million of sales (documented). My open points can all be handled in the terms.
-
-**Strongest objections**
-1. **Price, margin or cost of selling:** a cartridge costs $64, and the powder a restaurant could use instead costs about $20 a dose. At six cartridges a year that is $384 per restaurant (documented for ColdLine's price and usage; founder's claim for the powder). How many doses match one cartridge is not in the brief (unknown). When a restaurant cuts costs, this subscription is easy to question.
-2. **Valuation or stake:** $4.17 million is about 5.3 times pre-tax profit. A 12% stake represents only about $93,600 a year of that profit, so at today's level it takes over five years to match $500,000, even if every dollar were paid out (documented figures, my arithmetic).
-
-**Reasons to accept**
-- **Debt or losses:** no debt beyond normal supplier terms, and $780,000 profit before tax (documented). Sample: raised in 0 of 59 funded and 8 of 60 not funded pitches.
-- **Profit margin:** $47 is left per cartridge after landed cost, about 73%, and pre-tax profit is about 19% of sales (documented). Sample: a stated reason in 3 of 53 deals.
-- **Terms that reduced the risk:** the founders say they will discuss price and structure (founder's claim), and there are no lenders ahead of an investor (documented). Sample: a stated reason in 9 of 53 deals.
-
-**Reasons to refuse**
-- **Price, margin or cost of selling:** the powder is less than a third of the price per dose (founder's claim). Already answered: the margin is high, a customer costs $71 to win against about $282 a year left after landed cost, and 89% stay (documented). Sample: raised in 14 of 59 funded and 15 of 60 not funded pitches.
-- **Valuation or stake:** 12% pays back slowly at current profit. Already answered: the price is tied to real profit, and sales grew about 78% in a year (documented). Sample: raised in 13 of 59 funded and 19 of 60 not funded pitches.
-
-**Not known yet**
-- None of my factors. Three checks go into the offer:
-  - **Sales against customers:** 10,400 restaurants x 6 cartridges x $64 is about $3.99 million, slightly below the $4.1 million reported. A base that grew during the year should have produced less than that, so I want to see what else was sold, or whether customer growth has slowed (unknown).
-  - **Costs below the cartridge:** about $3 million is left after landed cost, but profit is $780,000. The brief does not explain the roughly $2.2 million between them, including any distributor commission, shipping to restaurants and founder pay (unknown).
-  - **Profit by distributor:** nearly all customers come through three distributors and trade shows (documented), but the brief does not say how much profit each one brings, or how easily each can leave (unknown).
-
-- **Strongest point:** the profit margin, about 73% per cartridge after landed cost and already producing $780,000 before tax (documented)
-- **Biggest risk:** the price gap to powder, $64 against about $20 a dose (founder's claim for the powder)
-
-**My offer**
-- **Amount and stake:** $500,000 for 15%, a post-money valuation of about $3.33 million.
-- **Payment:** $300,000 for 9% at closing, and $200,000 for the other 6% when the first of the two new distributors turns its letter of intent into a signed supply contract.
-- **Before signing:** monthly sales reconciled to active customers, a breakdown of the $2.2 million with founder pay at a market rate, profit by distributor, and the exit clauses in all three distributor agreements. If profit restated on that basis is lower, the valuation falls in proportion.
-- **If a distributor leaves:** if one of the three current agreements ends before I have recovered my $500,000, I receive $1 per cartridge until $250,000 is repaid. With a third fewer cartridges, about 42,700 a year, that costs about $43,000, so it does not choke cash.
-- **After signing:** monthly accounts, and my approval for new debt above $250,000.
-- **How I reached the price:** about 4.3 times pre-tax profit. My 15% represents $117,000 a year, which matches my money in about 4.3 years with no growth, and sooner with it.
-- **Highest valuation I would accept:** $3.9 million (5 times pre-tax profit), about 12.8% for $500,000. There the $1 royalty would start at closing instead of waiting for a distributor to leave, with the same $250,000 limit. At about 64,000 cartridges a year that costs about $64,000, or 8% of pre-tax profit, so it does not choke cash.
-
-- **What would change my mind:** a clean reconciliation and a cost breakdown showing profit rising faster than sales would move me to my highest valuation. Restated profit below about $500,000 would cut my price sharply. Cancellation reasons showing that few restaurants leave for powder would settle my first objection.
-- **Best partner:** an investor who knows recurring supplies sold through equipment distributors.
-- **Example:** [Bombas](https://www.sharktankblog.com/business/bombas/) (funded): an investor asked for a new valuation, then joined.
-
-**What changed:** My price stays at $500,000 for 15%, and I added protection if a distributor leaves. The reason comes from the Founder and Risk card: the product replaces technician visits, so a distributor that also sells service may lose income by promoting it (whether these three sell service is unknown). If a third of the $780,000 profit went with one distributor, my 15% would represent $78,000 a year instead of $117,000, and matching my money would take about 6.4 years instead of 4.3. The equal split is an assumption, so I handle this with a royalty that starts only if it happens, and with a check of the exit clauses, which the Product and Operations card also asks for. I also split the stake between the two payments, so I hold only what I have paid for. From the Market and Brand card I took the point that the number of powder doses is unknown, so the price gap per year is not settled yet.
-
-**Panel vote**
-1. **Strong competition or easy to copy** (Market and Brand card): powder sells at about $20 a dose (founder's claim) against a $64 cartridge, and the valve patent does not stop a restaurant from choosing it (documented). This covers the same point in my card and the Product card.
-2. **Risk, complexity or company structure** (Founder and Risk card): three distributors bring in nearly all customers (documented), and the product may cut their service income (unknown).
-3. **Founder or command of the numbers** (Founder and Risk card): 10,400 restaurants x 6 x $64 is about $3.99 million, below the $4.1 million reported in a year of fast growth (inputs documented, cause unknown). I chose this over my own valuation objection because the founders say they will discuss price, while sales they cannot explain would stop most investors.
-
-### Market and Brand Shark: ColdLine, Round 3
+### Finance
 
 - **Decision:** I'll invest, with conditions
-- **Reason:** Proven sales decided it: 10,400 restaurants pay on subscription and 89% of those active a year ago still do (documented).
+- **Reason:** Profit margin decided it: $780,000 of profit before tax and $29 left from each $64 cartridge (documented). Dependence on three distributors speaks against it, but the margin is already measured after their commission, and their agreements run for two more years (documented).
 
 **Strongest objections**
-1. **Strong competition or easy to copy:** A subscriber pays $384 a year (6 × $64, documented), while two powder descalers sell at about $20 a dose (founder's claim). At one dose per cartridge, powder would cost about $120 a year; the real number of doses is not in the brief (unknown). The patent covers the cartridge valve (documented), so it does not stop a restaurant from choosing powder.
-2. **Limited market or doubtful demand:** Nearly all customers are won through three ice machine distributors and trade shows (documented). That proves demand where a distributor introduces the product, not beyond it. The next step rests on two new distributors who have signed only letters of intent (documented).
+1. **Price, margin or cost of selling:** nearly every customer comes through three distributors and trade shows, and $18 of each $64 goes to distributor commission and delivery, slightly more than the $17 product cost (documented). At about 64,000 cartridges a year ($4.1 million ÷ $64), a commission rise of $5 a cartridge would cost about $320,000, or 41% of profit (estimate). The agreements have two years left (documented).
 
 **Reasons to accept**
-- **Proven sales:** 10,400 paying restaurants, 89% retention, and about $282 a year from each after product cost (6 × ($64 − $17), documented). Sample: a stated reason in 5 of 53 deals.
-- **Market opportunity:** restaurants swap the cartridge themselves instead of paying $180 to $250 for a technician visit (founder's claim), and sales up about 78% in a year show they buy that trade (documented). Sample: a stated reason in 12 of 53 deals.
-- **Major contract or customer:** three-year supply agreements with the three distributors, and a chain as largest customer at only 6% of sales (documented). Sample: a stated reason in 3 of 53 deals.
+- **Valuation or stake:** the ask is 5.3 times yearly profit ($4.17 million ÷ $780,000), based on accounts signed by an outside accountant (documented), and the founders are open on price (founder's claim). Sample: raised in 13 of 59 funded and 19 of 60 not funded pitches.
+- **Debt or losses:** profitable, with no debt beyond normal supplier terms (documented). Sample: raised in 0 of 59 funded and 8 of 60 not funded pitches.
+- **Profit margin:** $29 of $64, about 45%, is left after product, commission and delivery. A customer taking six a year leaves $174 and costs $71 to win, so the cost comes back in about five months (documented). Sample: a stated reason in 3 of 53 deals.
+- **Terms that reduced the risk:** the founders say they will discuss structure (founder's claim), and the main use of money, stock, can be paid for in stages. Sample: a stated reason in 9 of 53 deals.
 
 **Reasons to refuse**
-- **Strong competition or easy to copy:** powder has a much lower price per dose (founder's claim), and the valve patent does not block it (documented). Already answered in part: the patent runs until 2039, the distributor agreements last three years, and 89% of customers stay (documented). Sample: raised in 11 of 59 funded and 16 of 60 not funded pitches.
-- **Limited market or doubtful demand:** new customers come almost entirely through three distributors and trade shows (documented). Those distributors may also earn from the technician visits this product replaces (unknown). Already answered in part: existing demand is real and repeats (documented). Sample: raised in 17 of 59 funded and 15 of 60 not funded pitches.
-- **Weak or unproven sales:** mostly answered by $4.1 million in sales, up from $2.3 million, and $71 to win a customer (documented). One part is open: 10,400 × 6 × $64 is about $3.99 million, slightly below the last 12 months of sales (calculated from documented figures). A growing base should show the opposite, so either something else was sold or growth has slowed recently (unknown). Sample: raised in 7 of 59 funded and 12 of 60 not funded pitches.
+- **Price, margin or cost of selling:** the three distributors hold the route to customers and could ask for more when the agreements end (documented). Already answered: today's margin and the $71 cost to win a customer are healthy (documented), and the price is close to three $20 powder doses (founder's claim). Sample: raised in 14 of 59 funded and 15 of 60 not funded pitches. A real case: [Pup Stack](https://www.sharktankblog.com/business/pup-stack/) (funded) heard that shipping was expensive and marketing depended on a single channel, from an investor who still joined.
 
 **Not known yet**
-- **Name, brand or packaging:** the brief does not say whether a restaurant manager understands "ColdLine" as a descaling product without a distributor explaining it (unknown). Sample: raised in 4 of 59 funded and 7 of 60 not funded pitches.
+- None of my factors. Smaller open points are in the terms below.
 
-- **Strongest point:** 89% of restaurants active a year ago are still subscribed (documented). This is repeat buying, not a first-order spike.
-- **Biggest risk:** a cheaper powder that the patent does not block (founder's claim on the powder price; documented on the patent).
+- **Strongest point:** $780,000 of yearly profit with no debt (documented)
+- **Biggest risk:** a higher distributor commission when the agreements end in two years. The dependence is real (documented); the size of any rise is not known (unknown).
 
-**My offer:** $500,000 for 14%, a post-money valuation of about $3.57 million.
-- **Terms:**
-  - $300,000 at closing, once at least one of the two letters of intent has become a signed supply agreement.
-  - $200,000 once the new distributors have together brought 1,000 paying subscribers.
-  - Before signing, I see new customers, cancellations and sales by month and by distributor, plus the reasons customers gave for leaving, including any move to powder.
-  - Before signing, I see what is left per customer after distributor commission and shipping. Every $10 a year below $282 takes $104,000 off the valuation. At $200, for example, it would be about $2.75 million, or roughly 18% for $500,000.
-- **How I reached the price:** I value each proven customer at the $71 it cost to win plus one year of margin at $282, so 10,400 × $353 is about $3.67 million. I take off $71,000 to win the next 1,000 customers and prove the new channels, which leaves about $3.6 million, or 13.9%, rounded to 14%. I count only one year of margin because powder and the reliance on three distributors make later years less certain.
-- **Highest valuation I would accept:** $4.0 million, which is $500,000 for 12.5%, if both new distributors sign before closing and the $282 holds up. That is today's customers plus about 1,000 more at the same $353 each.
+**My offer:** $500,000 for 13%, post-money valuation about $3.85 million
+- **The sum:** $780,000 yearly profit × 5 years = $3.9 million. $500,000 ÷ $3.9 million = 12.8%, or 13% to the nearest half percent. $500,000 ÷ 13% = $3.85 million.
+- **Why this amount:** 13% of today's profit is about $101,000 a year, so the business can pay it back in about five years if profit is paid out and does not grow.
+- **Payment in stages, with shares issued in proportion:**
 
-- **What would change my mind:**
-  - *For a better price:* cancellation records showing few customers leave for powder, a yearly cost comparison at the real number of powder doses, and first orders from a new distributor.
-  - *Against the deal:* monthly records showing that new customers have dried up, or that recent customers cancel much faster than the 89% figure suggests.
-- **Best partner:** someone with relationships in restaurant equipment distribution and restaurant chains, who can open channels beyond the current three.
+| Stage | Amount | Stake | Paid when |
+|---|---|---|---|
+| 1 | $120,000 | about 3.1% | At signing, for the sales lead |
+| 2 | $255,000 | about 6.6% | The two new distributors have signed contracts. This buys stock for the founders' forecast: 2,500 restaurants × 6 cartridges × $17 |
+| 3 | $125,000 | about 3.3% | Reorders show the stock is needed, **and** at least one current distributor has renewed beyond its present term at no more than today's commission |
 
-**A comparable pitch:** [The Coop](https://www.sharktankblog.com/business/the-coop/) was funded although an investor objected that cheaper alternatives exist.
-
-**What changed:** The decision and the headline price stayed; three things around them moved.
-- The Finance card showed about $2.2 million of costs between product cost and profit that the brief does not explain. My price rests on $282 per customer, so it now falls if commission or shipping reduces that figure.
-- The Finance and Founder cards showed that customers × usage × price comes out below reported sales. I moved "Weak or unproven sales" from accept to refuse and asked for monthly customer figures.
-- I raised the second payment's target from 500 to 1,000 subscribers. The Product card's target of 1,000 made me recheck mine: my price already sets aside the cost of winning 1,000.
-
-My stake equals the Founder Shark's 14%, but it comes from the value of each customer, not from profit after losing a distributor.
-
-#### Panel vote
-1. **Strong competition or easy to copy** (Market and Brand card): powder at about $20 a dose against a $64 cartridge, and a patent that does not block it. The Finance and Product cards make the same point under other factors.
-2. **Hard to scale** (Product and Operations card): three distributors control nearly all access to customers, and the next two have signed only letters of intent.
-3. **Founder or command of the numbers** (Founder and Risk card): customers, usage and price do not obviously add up to $4.1 million. A poor answer would undermine every other figure in the pitch.
-
-### Product and Operations Shark: ColdLine, Round 3
-
-- **Decision:** I'll invest, with conditions
-- **Reason:** The product itself decided it: 10,400 restaurants subscribe and 89% of those active a year ago still do (documented). The open risks can be checked before signing or covered by staged money.
-
-**Strongest objections**
-1. **Hard to scale:** nearly all customers come through three distributors and trade shows, and the next two distributors have signed only letters of intent (documented). The cartridge also replaces a $180 to $250 technician visit (founder's claim), so a distributor that sells service may have a reason not to push it. Whether these distributors earn from service is (unknown).
-2. **Product not convincing:** a cartridge costs $64 (documented), while powder descalers cost about $20 a dose (founder's claim). The patent covers the cartridge valve, so it does not stop a restaurant from choosing powder (documented).
-
-**Reasons to accept**
-- **The product itself**: a two-minute swap replaces a technician visit at $180 to $250 (founder's claim), and 89% of customers active a year ago are still subscribed (documented). Sample: a stated reason in 9 of 53 deals.
-- **Protection or proprietary technology**: a granted US utility patent on the valve, owned by the company and valid until 2039 (documented). It protects the valve, not descaling in general. Sample: a stated reason in 3 of 53 deals. A granted patent also drew offers in [Nimble](https://dragonsden.blog.gov.uk/2020/03/08/dragons-den-series-17-episode-9/), though the source is the Intellectual Property Office's blog and may overstate its role.
-- **Too early to invest**: answered by $4.1 million in sales over the last 12 months, independent lab certification for drinking water contact, and a second approved supplier (documented). Sample: raised in 5 of 59 funded and 9 of 60 not funded pitches.
-
-**Reasons to refuse**
-- **Hard to scale**: growth relies on three distributors, and the next two are not under contract (documented). Already answered: the current three have three-year supply agreements, the manufacturer runs at 45% of capacity, and a second supplier is approved (documented). Distribution would break before production does. Sample: raised in 10 of 59 funded and 6 of 60 not funded pitches.
-- **Product not convincing**: powder costs less than a third as much per dose (founder's claim for the powder price). Already answered: existing customers keep paying for the cartridge, with 89% retained (documented). Still open: whether the next customers will pay the difference. Sample: raised in 9 of 59 funded and 14 of 60 not funded pitches.
-
-**Not known yet**
-- None of my factors. These details become conditions below: the distributors' exit clauses and service income, the second supplier's capacity, cartridges actually shipped per restaurant, and how many powder doses do the work of one cartridge.
-
-- **Strongest point:** The product itself: 89% of customers active a year ago are still subscribed (documented).
-- **Biggest risk:** Hard to scale: three distributors control nearly all access to customers (documented), and some may lose service income to this product (unknown).
-
-**My offer**
-- **Amount and stake:** $500,000 for 13%, a post-money valuation of about $3.85 million.
-- **Stages:** $250,000 for 6.5% at closing. The other $250,000 for 6.5% when one new distributor has signed a supply agreement of at least two years and brought in 1,000 active restaurants.
+- If stage 3 is not reached within 12 months, it is not paid and its shares are not issued.
 - **To see before signing:**
-  - The three distributor agreements, with no exit on short notice, and a statement of whether each distributor sells descaling visits.
-  - Cartridges shipped per active restaurant, by month.
-  - The patent claims, and the second supplier's written capacity and lead time.
-- **How I reached the price:**
-  - *Milestone:* the current three distributors average about 3,470 restaurants each, if nearly all 10,400 came through them. I assume the two new ones together bring that many in their first year.
-  - *Cost:* about $177,000 for six months of cartridges, $246,000 to win the restaurants at $71 each, and $77,000 towards a sales lead, for a total of $500,000.
-  - *Value:* 3,470 restaurants × 6 × $64 adds about $1.33 million a year, bringing sales to about $5.43 million. I value the company then at one times sales, my own assumption, and take off 30% because the new distributors are not signed and powder is cheaper. That gives about $3.8 million.
-- **If restaurants use fewer cartridges:** at five a year instead of six, the same calculation gives about $3.65 million, so my stake for $500,000 becomes 13.7%, split equally between the two payments.
-- **Highest valuation I would accept:** $4 million post-money ($500,000 for 12.5%), if a new distributor signs a full agreement before closing and the shipping records confirm six cartridges a year.
+  - The commission clauses, and whether distributors can raise their rate before the term ends.
+  - A match between sales and customer numbers. $4.1 million at $64 and six a year needs about 10,700 customers all year, yet there are 10,400 today after a year of fast growth. First-order kits or larger users may explain it (unknown).
+  - A yearly payout policy for profit not needed for stock.
+- **Highest valuation I would accept:** $4.17 million, the founders' price, if the two new contracts are signed and current commissions are fixed for three more years.
 
-- **What would change my mind:**
-  - *For better terms:* a signed agreement with a new distributor, and a side-by-side test against both powders showing doses needed, scale removed, staff time and machine downtime.
-  - *To make me leave:* a distributor agreement that can be ended at short notice, with the distributor free to sell a rival cartridge.
-- **Best partner:** someone who has sold consumables through food service equipment distributors and can open direct accounts with restaurant chains.
+**What would change my mind**
+- Better: commissions fixed in writing beyond the next two years, or online shop figures showing a cost to win a customer near $71.
+- Worse: a clause letting distributors raise commission at will, or a gap between sales and subscriptions that nobody can explain.
 
-**What changed:** My decision and main price stay the same; I tightened three terms.
-- From the Founder and Risk card: distributors may lose service income to the cartridge. I added this to my first objection and ask for it before signing. It does not move my price, because half my money already waits for a new distributor to bring in 1,000 active restaurants.
-- From the Finance and Founder cards: 10,400 restaurants × 6 × $64 does not obviously match $4.1 million in sales. My price depends on six cartridges a year, so I added a shipping check and a lower price if usage is five.
-- From the Market card: the number of powder doses that equal one cartridge is unknown, so the test I want now measures it.
+**Best partner:** Look for an investor who has relationships with food service distributors and restaurant chains, to open routes beyond the first three.
+
+**What changed:** I tightened stage 3. In Round 2 it needed only reorders; now it also needs one renewed distributor, and it expires after 12 months. The reason comes from the Market card: when the distributors' exclusivity ends in two years, a machine maker could approach the same distributors. That gives them a stronger hand on commission, while my price counts five years of profit. The Founder card's second stage showed that a renewal can be tied to payment. My amount and price stay the same: the risk is about future commission, today's profit is unchanged, and the stage now protects me.
 
 #### Panel vote
-1. **Strong competition or easy to copy** (Market and Brand): powder costs about $20 a dose against a $64 cartridge (founder's claim for the powder), and the valve patent does not block it (documented).
-2. **Risk, complexity or company structure** (Founder and Risk): three distributors on three-year agreements bring in nearly all customers (documented), and may lose service income to this product (unknown). This covers my own "Hard to scale" point and states it better.
-3. **Founder or command of the numbers** (Founder and Risk): customers, usage and price do not obviously add up to $4.1 million in a year of fast growth (inputs documented, cause unknown). A poor answer would put every other number in doubt.
+1. **Strong competition or easy to copy:** the distributors' ban on rival cartridges ends in two years (documented), and nothing stops a machine maker from selling through the same doors. The Product and Founder cards raise the same dependence under other factors, so I count it once.
+2. **Limited market or doubtful demand:** one consumable for one machine, with about 200 of 10,400 customers asking for the next product (founder's claim).
+3. **Price, margin or cost of selling:** commission and delivery already take $18 of each $64 (documented), and three partners can ask for more.
 
-### Founder and Risk Shark, Round 3: ColdLine
+### Market and Brand
 
-**Decision:** I'll invest, with conditions
+- **Decision:** I'll invest, with conditions
+- **Reason:** Proven sales decided it: 10,400 restaurants pay on subscription and 89% of those active a year ago still do (documented). The dependence on three distributors speaks against it, but their ban on rival cartridges has two years left (documented), which is time to prove a second channel.
+- **Strongest objections:**
+  1. **Strong competition or easy to copy:** nothing stops an ice machine maker from selling its own descaling to the same buyers (founder's claim). In two years the three distributors who bring nearly all customers will also be free to carry a rival cartridge (documented).
+  2. **Limited market or doubtful demand:** this is one consumable for one machine, and only about 200 of 10,400 customers, roughly 2%, have asked for the next product (founder's claim). Growth depends on finding more ice machine owners.
+- **Reasons to accept:**
+  - **Weak or unproven sales:** answered. Sales rose from $2.3 million to $4.1 million in a year, up 78% (documented). Sample: raised in 7 of 59 funded and 12 of 60 not funded pitches.
+  - **Proven sales:** 10,400 subscribers, 89% still active after a year, and $71 to win one (documented). At $29 left per cartridge, that cost returns in about 2.4 cartridges, or five months. Sample: a stated reason in 5 of 53 deals.
+  - **Market opportunity:** a clear business buyer, the restaurant with an ice machine, already pays about $384 a year for six cartridges (documented). A technician costs $180 to $250 a visit (founder's claim). Sample: a stated reason in 12 of 53 deals.
+- **Reasons to refuse:**
+  - **Strong competition or easy to copy:** machine makers are free to enter, and the distributor lock has two years left. Already answered in part: the valve patent runs to 2039 (documented), and powder at about $60 for the same work saves only about $4 while stopping the machine for 40 minutes (founder's claim). Sample: raised in 11 of 59 funded and 16 of 60 not funded pitches.
+  - **Limited market or doubtful demand:** one machine, one consumable, and little recorded demand for the next product (founder's claim). Already answered: demand for the cartridge itself is shown by renewals (documented). Sample: raised in 17 of 59 funded and 15 of 60 not funded pitches.
+  - **Major contract or customer:** the three supply agreements have only two years left, and nearly all customers arrive through them and trade shows (documented). Already answered in part: two more distributors signed letters of intent, and no single customer exceeds 6% of sales (documented). Sample: a stated reason in 3 of 53 deals.
+- **Not known yet:**
+  - **Name, brand or packaging:** the name is a registered trademark (documented), but whether a restaurant manager understands "ColdLine" without explanation is not stated (unknown). Sample: raised in 4 of 59 funded and 7 of 60 not funded pitches.
+- **Strongest point:** 89% of last year's customers are still active (documented).
+- **Biggest risk:** a machine maker launches its own descaling just as the distributors become free to sell it. The two-year limit is documented; that nothing stops a machine maker is the founder's claim.
+- **My offer:** $312,000 for 7.5%, post-money valuation $4.16 million.
+  - **Amount:** 2,500 new restaurants × $71 = $177,500; 200 more won through the direct shop × $71 = $14,200 (estimate, since direct cost is untested); sales lead $120,000. Total $311,700, rounded to $312,000. I leave out the stock because it does not win customers; profit or supplier terms could carry it.
+  - **Valuation:** $29 × 6 = $174 a year per customer. Three years at 89% retention (1 + 0.89 + 0.79 = 2.68) gives about $467 (estimate). 10,400 × $467 = $4.86 million, plus 2,700 new × ($467 − $71) = $1.07 million. The total is about $5.9 million, before wages and other overheads. That is above the founders' price, so I offer theirs: $312,000 ÷ $4.17 million = 7.5% to the nearest half percent.
+  - **Tested against a higher commission:** if distributors took $5 more per cartridge, each customer would bring $144 a year, or about $386 over three years. The same sum gives about $4.9 million, still above the founders' price.
+  - **Terms:** $192,000 at signing. The remaining $120,000 follows when one new distributor turns its letter into a first paid order and the shop wins 200 paying restaurants at $71 or less each. Shares are issued in proportion to the money paid.
+  - **Before signing:**
+    - Retention shown separately for each distributor.
+    - The commission and exit clauses in all three agreements, and a start on renewing them.
+    - An explanation of the customer count: $4.1 million at $384 a year needs about 10,700 customers all year, yet there are 10,400 now, after a year of growth.
+  - **Highest valuation I would accept:** $4.17 million.
+- **What would change my mind:** for better terms, distributor agreements renewed beyond two years, or direct customers who stay as long as the others. Against the deal, a machine maker already preparing a rival cartridge with one of the three distributors, retention well below 89% at any of them, or a customer count that nobody can explain.
+- **Best partner:** someone with contacts at ice machine makers and national restaurant supply chains.
+- **What changed:** I added two checks before signing, on commission and exit clauses and on the customer count. Both come from the Finance card, which showed what a $5 commission rise would cost and that sales and customer numbers do not quite match. I tested my own valuation against that rise and it still came out above the founders' price, so my price stays the same.
 
-**Reason:** "The founder" decided it: two full-time founders with direct trade experience own 100% of a company that itself holds the patent (documented), and I can cover the risks with checks before signing and staged money.
+#### Panel vote
+1. **Strong competition or easy to copy** (Market and Brand): an ice machine maker already sells to these buyers and could offer its own descaling, and the patent covers only the valve.
+2. **Price, margin or cost of selling** (Finance): three distributors control the route to customers, and a $5 higher commission would take about 41% of profit. The Product and Founder cards raise the same dependence, so I count it once, here, where its cost is shown.
+3. **Limited market or doubtful demand** (Market and Brand): one consumable for one machine, with only about 2% of customers asking for the next product.
 
-**Strongest objections:**
-1. **Risk, complexity or company structure:** three outside distributors, plus trade shows, bring in nearly all customers, on three-year agreements (documented). Your product also replaces a $180 to $250 technician visit (founder's claim). If those distributors sell service too, you are asking them to promote something that cuts their own income. Whether your three earn from service is (unknown).
-2. **Founder or command of the numbers:** 10,400 restaurants × 6 cartridges × $64 is about $3.99 million for a full year, yet you report $4.1 million, in a year when sales grew from $2.3 million (inputs documented). If the customer base grew during the year, subscriptions should have brought in less than $3.99 million. Other sales or larger sites may explain it; the cause is (unknown).
+### Product and Operations
 
-**Reasons to accept:**
-- **The founder:** both founders are full time; one ran service for an ice machine distributor for 11 years, the other ran operations at a packaging firm (documented). Sample: a stated reason in 13 of 53 deals. A comparable case is [Russell and Atwell Fresh Chocolatiers](https://www.confectioneryproduction.com/feature/41334/exclusive-fresh-chocolate-from-russell-atwell-wows-dragons-den/), where the source, a trade magazine interviewing the founders, credits long sector experience and a distinctive product.
+- **Decision:** I'll invest, with conditions
+- **Reason:** The product itself decided it: 89% of the restaurants active a year ago still are (documented). Powder costs nearly the same for the same work (founder's claim), yet customers keep the cartridge, so the reason holds.
+- **Strongest objections:**
+  1. **Hard to scale:** nearly all customers arrive through three ice machine distributors and trade shows, and the distributor agreements have two years left (documented). Nothing stops an ice machine maker from entering (founder's claim). Growth runs through doors the company does not own.
 
-**Reasons to refuse:**
-- **Risk, complexity or company structure:** access to customers sits with three distributors on three-year agreements (documented). Already answered: the company owns the patent until 2039, has no debt, is lab certified for drinking water contact, carries liability insurance and has a second approved supplier (documented). Sample: raised in 4 of 59 funded and 9 of 60 not funded pitches.
-- **Founder or command of the numbers:** customers, usage and price do not obviously reconcile with $4.1 million in sales (inputs documented, cause unknown). Already answered: an outside accountant signed the accounts, and retention and the $71 cost of winning a customer come from the subscription system (documented). Sample: raised in 9 of 59 funded and 20 of 60 not funded pitches.
+**Reasons to accept**
+- **The product itself:** a two-minute swap replaces a technician visit at $180 to $250 (founder's claim). The cartridge is lab certified for parts touching drinking water, and 89% of customers stayed after a year (documented). Sample: a stated reason in 9 of 53 deals.
+- **Too early to invest:** answered by 10,400 subscribed restaurants, a contract manufacturer and an approved second supplier (documented). Sample: raised in 5 of 59 funded and 9 of 60 not funded pitches.
 
-**Not known yet:**
-- No factor is wholly unknown. The open details are the distributors' exit and renewal clauses and their freedom to sell a rival cartridge, what the founders pay themselves, the insurance limit, and whether there is founder vesting or a shareholder agreement (unknown).
+**Reasons to refuse**
+- **Hard to scale:** three distributors bring nearly all customers (documented), and ten times the volume needs a second line at about $300,000 (founder's claim). Already answered: the manufacturer is at 45% of capacity, and two new distributors have signed letters of intent (documented). Sample: raised in 10 of 59 funded and 6 of 60 not funded pitches.
+- **Product not convincing:** one $64 cartridge does the work of about three $20 powder doses, so against powder it saves time, not money (founder's claim). Already answered: 89% stay (documented), and powder needs the machine off for 40 minutes (founder's claim). Sample: raised in 9 of 59 funded and 14 of 60 not funded pitches.
+- **Protection or proprietary technology:** the patent covers the cartridge valve (documented), and nothing stops an ice machine maker from entering with its own method (founder's claim). Already answered: the patent is granted, owned by the company and valid until 2039, with a signed waiver from the former employer (documented). Sample: a stated reason in 3 of 53 deals. A similar case: [GripIt Fixings](https://bmmagazine.co.uk/entrepreneur-interviews/teenager-jordan-daykin-tames-tv-dragon-deborah-meaden-invests/), a practical fix for a common problem with a patent already in place.
 
-**Strongest point:** the founders' experience and full commitment, with the patent already inside the company (documented)
+**Not known yet**
+- None of my factors.
 
-**Biggest risk:** dependence on three distributors that may lose service income to this product (dependence documented, conflict unknown)
+- **Strongest point:** 89% of customers active a year ago still use the product (documented)
+- **Biggest risk:** growth depends on three distributors whose agreements have two years left (documented)
+- **My offer:** $375,000 for 9.5%, post-money valuation about $3.95 million.
+  - **Amount:** the next milestone is 2,500 more restaurants. Stock for a full year is 2,500 × 6 × $17 = $255,000, plus $120,000 for the sales lead = $375,000. The other $125,000 of requested stock can wait until orders call for it.
+  - **Valuation:** rebuilding what exists comes to $2.04 million:
+    - winning 10,400 customers at $71 = $738,000
+    - valve, tooling and certification = $500,000 (estimate)
+    - two years of team and systems = $800,000 (estimate)
 
-**My offer:** $500,000 for 14%, post-money valuation about $3.57 million.
+    Add my $375,000, plus $1.56 million for the patent and signed distributors. That extra is two years of current profit, because two years are left on the agreements. Total: about $3.97 million.
+  - **Stake:** $375,000 ÷ $3.97 million = 9.4%, or 9.5% to the nearest half percent.
+  - **Stages:** $200,000 at signing for 5%. The other $175,000, for 4.5%, when both new distributors have binding contracts and one has reordered.
+  - **To see before signing:**
+    - the exit and renewal clauses in all three distributor agreements; if one can leave at short notice, I recalculate the $1.56 million extra
+    - cartridges shipped per restaurant per year, matched to sales
+    - the patent file and waiver, and records behind my two estimates
+    - the manufacturer's written price for a second line
+    - a side-by-side test against powder
+  - **To agree at signing:** renewal talks with the three current distributors start within six months.
+  - **Highest valuation I would accept:** $4.17 million, the founders' own, if at least one current distributor extends its agreement by two years before signing.
+- **What would change my mind:** upward, a signed extension from a current distributor, or repeat orders in the direct shop from restaurants no distributor introduced. Downward, a machine maker already preparing a built-in descaler, a distributor free to leave at short notice, or a powder test showing no real saving in downtime.
+- **Best partner:** someone with experience selling consumables to restaurant chains and links to ice machine makers.
+
+**What changed:** The decision and price stay; two checks and one placement changed.
+- **Founder and Risk card:** it asks to read the exit clauses. My price counts two years of distributor protection, so I now check that those two years are really binding.
+- **Finance card:** at $64 and six cartridges a year, sales imply about 10,700 customers all year, against 10,400 today after fast growth. My stock figure relies on six a year, so I added a usage check.
+- **Market and Brand card:** its point about machine makers made me move protection to the reasons to refuse. The price already allows for this, since I count two years of protection and not the patent's full term.
+
+#### Panel vote
+1. **Strong competition or easy to copy** (Market and Brand card): the distributors' ban on rival cartridges has two years left (documented), and nothing stops an ice machine maker from selling its own descaling (founder's claim).
+2. **Price, margin or cost of selling** (Finance card): three distributors hold the route to customers. A $5 rise in commission per cartridge would take about 41% of profit. This also covers the distributor dependence on my card and the Founder and Risk card.
+3. **Limited market or doubtful demand** (Market and Brand card): one consumable for one machine, and only about 200 of 10,400 customers have asked for the next product (founder's claim).
+
+### Founder and Risk
+
+- **Decision:** I'll invest, with conditions
+- **Reason:** "The founder" decided it: two full-time founders whose past jobs match this business, one with 11 years running service for an ice machine distributor (documented). Reliance on three distributors speaks against it, but the founders named that weakness themselves and opened a direct shop (founder's claim), and the agreements have two years left (documented).
+
+**Strongest objections**
+1. **Risk, complexity or company structure:** nearly all of the 10,400 customers were won through three distributors and trade shows, and the distributor agreements end in two years (documented). The ban on rival cartridges ends with them, and nothing stops an ice machine maker from launching its own (founder's claim). One partner's decision could close the main route to new customers.
+
+**Reasons to accept**
+- **The founder:** both founders are full time, with backgrounds in ice machine service and packaging operations, and they own 100% (documented). Asked for the weakest point, they named a real one (founder's claim). Sample: a stated reason in 13 of 53 deals.
+
+**Reasons to refuse**
+- **Risk, complexity or company structure:** the distributor dependence above (documented). Already answered: the company owns the patent and trademark, the former employer signed a waiver, an independent lab certified the product, and liability insurance is in place (documented). Sample: raised in 4 of 59 funded and 9 of 60 not funded pitches.
+- **Founder or command of the numbers:** two sets of figures do not line up. The $380,000 stock budget buys about 22,350 cartridges at $17, while 2,500 new restaurants using six a year need 15,000, or $255,000 (founder's claim for the plan, documented for the unit figures). Also, $4.1 million at $64 and six a year needs about 10,700 customers for the whole year, but there are 10,400 now, after a year of fast growth (documented). Already answered: the accounts are signed by an outside accountant, and profit, retention and the cost of winning a customer are documented. Sample: raised in 9 of 59 funded and 20 of 60 not funded pitches.
+
+**Not known yet**
+- None of my factors. The reason for the gap between sales and customer numbers is open (unknown), and I handle it as a condition before signing.
+
+- **Strongest point:** the founders know this trade from the inside and work in it full time (documented).
+- **Biggest risk:** the main route to new customers rests on three agreements that end in two years (documented).
+
+**My offer:** $500,000 for 14%, post-money valuation about $3.57 million
+- **First stage:** $375,000 at closing for 10.5%. This is $120,000 for the sales lead plus $255,000 of stock, one year of supply for the forecast customers.
+- **Second stage:** $125,000 for 3.5%, at the same valuation, once both letters of intent are signed contracts and at least one current distributor has renewed beyond its present term without a higher commission. If this has not happened within 12 months, I am not obliged to pay and the 3.5% is not issued.
 - **Before signing:**
-  - a one-page reconciliation of customers, cartridges shipped and sales, checked against the accounts;
-  - founder pay for the last 12 months, and profit restated with both founders on a market salary;
-  - all three distributor agreements, including exit, renewal, change-of-ownership and rival-product clauses;
-  - the patent record, and the insurance policy with its limit.
-- **Payment:** $300,000 for 8.4% at closing, and $200,000 for 5.6% when at least one of the two letters of intent becomes a signed supply agreement and no current distributor can leave on less than 12 months' notice.
-- **Going forward:** four-year vesting for both founders, a monthly report on customers won and lost by distributor, and immediate notice of any product safety complaint.
-- **If the sales or customer figures turn out to be untrue,** there is no deal.
-- **How I reached it:** I priced the company as if one of three distributors left. Two thirds of the $780,000 profit is $520,000; at six times, that is $3.12 million, plus my $500,000 makes $3.62 million, which I rounded to a 14% stake. The equal split between distributors and the multiple of six are my assumptions.
-- **If restated profit is lower,** the same formula applies. For example, $680,000 gives about $3.22 million, or 15.5% for $500,000.
-- **Highest valuation I would accept:** $4 million post-money (12.5%), if the agreements prove hard to exit, the numbers reconcile and restated profit holds at about $780,000.
+  - The three distributor agreements, including the exit and commission clauses, and sales by distributor.
+  - A one-page match between sales in the accounts and cartridges shipped to subscribers. First-order kits, larger users or one-off sales may explain the gap. If nobody can explain it, I do not sign.
+- **After signing:**
+  - Renewal talks with the current distributors start within six months.
+  - Both founders commit to stay full time for four years, with shares returning to the company if one leaves early.
+  - I get a quarterly report on sales by distributor, retention and direct shop orders.
+- **The sum:** the founders' $4.17 million, less 10% for distributor dependence and 5% for the gap between stock budget and forecast: $4.17 million × 0.85 = $3.54 million. $500,000 ÷ $3.54 million = 14.1%, rounded to 14%. The two percentages are my judgment (estimate).
+- **Highest valuation I would accept:** $3.96 million, a stake of 12.5% to the nearest half percent, if a distributor renews before signing and the 10% deduction falls away: $4.17 million × 0.95.
 
-**What would change my mind:**
-- Toward your price: sales by distributor showing none dominates, renewal rights in the agreements, and proof that distributors earn more from your refills than they lose in service visits.
-- Toward leaving: a customer or sales figure that turns out to be untrue, or a safety complaint you knew about and did not mention.
+- **What would change my mind:** a signed renewal, or direct shop figures showing customers won without a distributor, would move me toward the higher valuation. A clause letting a distributor leave at short notice, an undisclosed dispute with one, or a sales gap with no explanation would make me reopen or leave the deal.
+- **Best partner:** Look for an investor who has relationships with restaurant chains and food equipment distributors, to open routes beyond the current three.
 
-**Best partner:** someone with relationships across restaurant equipment distribution and restaurant chains, who can open routes to customers beyond the current three distributors.
-
-**What changed:** my decision and starting price stay the same, but two terms are tighter.
-- From the Finance card: about $2.2 million of costs, possibly including founder pay, is unexplained. My price rests on the $780,000 profit, so I now ask for founder pay and let the price follow restated profit.
-- From the Product card: a distributor might be able to leave on short notice and sell a rival cartridge. That is the event my price assumes, so I now check for it and tie the second payment to 12 months' notice.
-- My 14% matches the Market Shark's stake, but I reached it separately: theirs values each customer, mine values the profit left if one distributor leaves.
+**What changed:** my decision and price stay the same, but my terms are stricter.
+- From the Finance card: I added the sales match before signing, because an unexplained gap is a question about command of the numbers. I took nothing more off the price, since the answer comes before any money moves. A renewal now also has to hold the commission: Finance showed that $5 more per cartridge would cost about 41% of profit, so a renewal at a worse rate would not remove the risk.
+- From the Product card: I added the six-month start for renewal talks.
+- Correction: I now grade "nothing stops an ice machine maker" as the founder's claim, not documented.
 
 #### Panel vote
-1. **Strong competition or easy to copy** (Market and Brand): powder costs about $20 a dose (founder's claim) against a $64 cartridge, and the valve patent does not stop a restaurant from choosing it (documented). The Finance and Product cards make the same point; this one states it best because it also shows the limit of the patent.
-2. **Hard to scale** (Product and Operations): reach depends on three distributors the company does not own, and the next two have signed only letters of intent (documented). This covers the main point of my own first objection and of the Market card's second.
-3. **Founder or command of the numbers** (Founder and Risk): customers × usage × price gives about $3.99 million against $4.1 million reported (inputs documented, cause unknown). It is from my own area, but I chose it over valuation because the founders are open to a different price (founder's claim), while a bad answer about sales would end the conversation at any price. The Finance card found the same gap independently.
+1. **Strong competition or easy to copy** (Market and Brand card): the ban on rival cartridges ends in two years (documented), and an ice machine maker could sell its own descaling to the same buyers (founder's claim). This states the danger behind the distributor dependence best, so I do not vote again for my own "Risk" objection or for "Hard to scale".
+2. **Limited market or doubtful demand** (Market and Brand card): one consumable for one machine, and only about 200 of 10,400 customers asked for the next product (founder's claim).
+3. **Price, margin or cost of selling** (Finance card): commission and delivery already take $18 of each $64 (documented). Distributors could stay loyal and still ask for more, so this is a separate question from a rival entering.
 
 ## 5. The brief
-
 - Idea: descaling cartridges for commercial ice machines, on a refill subscription. Restaurants swap the cartridge themselves in two minutes instead of booking a technician. (founder's claim)
 - Country and currency: United States, US dollars
 - Amount asked and stake: $500,000 for 12%. Implied post-money valuation: about $4.17 million
@@ -345,3 +300,13 @@ My stake equals the Founder Shark's 14%, but it comes from the value of each cus
 - Team: two founders full time, one ran service for an ice machine distributor for 11 years, the other ran operations at a packaging firm; six staff. The founders own 100% (documented)
 - Use of money: stock for two new distributors who have signed letters of intent, and a sales lead (documented: letters)
 - Terms: the founders say they are open to discussing the price and structure (founder's claim)
+
+## Answers to the panel's questions
+- After product cost, distributor commission and delivery, $29 of the $64 is left (documented: accounts)
+- Valuation: about five times last year's profit. $380,000 for stock, $120,000 for the sales lead; the founders expect 2,500 more restaurants in 12 months (founder's claim)
+- Cost against powder: one cartridge does the work of about three powder doses, and powder needs the machine off for 40 minutes; a third of customers used powder before (founder's claim)
+- The distributor agreements bar selling a rival cartridge for their three-year term; two years are left (documented). Nothing stops an ice machine maker
+- At ten times the volume the outside manufacturer would run out of room; a second line costs about $300,000 (founder's claim)
+- Next product: a water filter for the same machines, asked for by about 200 customers (founder's claim)
+- Weakest point: dependence on three distributors; a direct online shop opened last month (founder's claim)
+- The name is a registered trademark of the company, and the former employer signed a waiver on the valve (documented)
