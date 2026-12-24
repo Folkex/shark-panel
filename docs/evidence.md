@@ -15,6 +15,19 @@ The pitches come from random samples drawn from a larger database of Shark Tank 
 
 Claude read each published page and assigned objections and reasons to fixed categories. An item counts only when the source states it. The evidence files hold short summaries, not quotations.
 
+## Arab pitches
+
+Each evidence file ends with a separate section of pitches from Shark Tank Egypt: 14 in all, 7 funded, 6 not funded and 1 whose outcome is not confirmed. They are examples to cite, not data to count.
+
+- **Why they are separate.** The US pitches are a random sample. These were kept only because a newspaper reported what the investors said, so adding them would distort the counts.
+- **Sources.** The investors' words come from two Egyptian newspapers, Al-Dostor and Youm7. Where the newspaper gives no outcome, it comes from the [Shark Tank Egypt Directory](https://shark-tank-egypt.directory/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
+- **Objections and advice.** Egyptian reports often give the panel's advice rather than a refusal. Those entries start with "Advice".
+- **No reasons for funding.** No report clearly stated why an investor said yes, so none is recorded.
+- **Left out: directory-only statements.** The directory describes objections in about 20 more pitches, but the newspaper pages we checked did not confirm them.
+- **Left out: Dubai.** The only detailed source found was a blog that mixes its own opinions with what the investors said, and contradicts itself on basic facts.
+- **Not found: other Arab countries.** Searches turned up no reports of investors' reasons on Shark Tank Lebanon, and no Saudi version.
+- **Second reading.** Of the 12 newspaper pages cited, seven were read again to check the entries. Al-Dostor blocked a second reading of the other five, which cover Agrcology, Scoopy Scooters, Sporty Pro, Dajin, StepInside and Habu Arts.
+
 ## What the numbers do not show
 
 - **They do not predict funding.** They show that a question really gets asked, not that a certain answer raises your chances.
