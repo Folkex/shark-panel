@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 430" role="img" aria-labelledby="t d" font-family="'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="t">Shark Panel</title>
+<desc id="d">Four shark fins above a waterline, one for each shark: Finance, Market and Brand, Product and Operations, Founder and Risk.</desc>
+<rect width="1280" height="430" rx="14" fill="#0E5468"/>
+<path d="M0 262H1280V416A14 14 0 0 1 1266 430H14A14 14 0 0 1 0 416Z" fill="#083646"/>
+<text x="64" y="82" font-size="54" font-weight="700" fill="#fff">Shark Panel</text>
+<text x="408" y="80" font-size="24" fill="#DCEBF0">Face four tough investors before you face real ones.</text>
+<path transform="translate(84 262) scale(1)" d="M0 0C34 -18 70 -92 138 -128C120 -84 126 -32 156 0Z" fill="#F2B544"/>
+<text x="64" y="330" font-size="23" font-weight="700" fill="#fff">Finance</text>
+<text x="64" y="362" font-size="19" fill="#C9DEE5">Does my money come back,</text>
+<text x="64" y="387" font-size="19" fill="#C9DEE5">and when?</text>
+<path transform="translate(380 262) scale(0.82)" d="M0 0C34 -18 70 -92 138 -128C120 -84 126 -32 156 0Z" fill="#5FC9A3"/>
+<text x="360" y="330" font-size="23" font-weight="700" fill="#fff">Market and Brand</text>
+<text x="360" y="362" font-size="19" fill="#C9DEE5">Who buys, and why</text>
+<text x="360" y="387" font-size="19" fill="#C9DEE5">from you?</text>
+<path transform="translate(676 262) scale(1.12)" d="M0 0C34 -18 70 -92 138 -128C120 -84 126 -32 156 0Z" fill="#7FC4EC"/>
+<text x="656" y="330" font-size="23" font-weight="700" fill="#fff">Product and Operations</text>
+<text x="656" y="362" font-size="19" fill="#C9DEE5">Does it work, and</text>
+<text x="656" y="387" font-size="19" fill="#C9DEE5">can it grow?</text>
+<path transform="translate(972 262) scale(0.92)" d="M0 0C34 -18 70 -92 138 -128C120 -84 126 -32 156 0Z" fill="#F08A7B"/>
+<text x="952" y="330" font-size="23" font-weight="700" fill="#fff">Founder and Risk</text>
+<text x="952" y="362" font-size="19" fill="#C9DEE5">Can I trust this person</text>
+<text x="952" y="387" font-size="19" fill="#C9DEE5">and this company?</text>
+</svg>
