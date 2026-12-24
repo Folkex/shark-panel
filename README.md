@@ -2,7 +2,7 @@
 
 # Shark Panel
 
-A Claude Code skill that helps founders rehearse an investor pitch. Four agents each examine one side of your business, ask what you left out, make a decision and negotiate. You get their conditions and the three things to fix first.
+A Claude Code skill that helps founders rehearse an investor pitch. Four agents each examine one side of your business, ask what you left out, set their own price and negotiate. You get a one-page report: their decisions, the three objections to prepare for, and what to do next.
 
 It answers in English, or in Arabic when you ask.
 
@@ -27,18 +27,26 @@ flowchart LR
     B --> C[You answer up to<br>eight questions]
     C --> D[Each shark decides]
     D --> E[One round of<br>negotiation]
-    E --> F[Report and<br>top three fixes]
+    E --> F[Vote on the top<br>three objections]
+    F --> G[One-page report]
 ```
 
-Each shark reaches one of three decisions: **I'll invest, with conditions**, **I need evidence**, or **I'm out**. Every judgment is marked as documented, your own claim, or unknown. Missing information leads to a question, never to a rejection.
+Each shark reaches one of three decisions: **I'll invest, with conditions**, **I need evidence**, or **I'm out**. Every judgment is marked as documented, your own claim, or unknown. Missing information leads to a question or a condition, never to a rejection. Sharks can say no: a business that loses money on every sale was refused by all four in our test.
 
 ## What the report tells you
 
+The first page has the result, each shark's decision and offer, the top three reasons to invest, the top three objections, and up to three next steps. The detail follows:
+
 - **Why each shark would accept or refuse.** Every factor is listed as a reason to accept, a reason to refuse or not known yet, with the fact from your business behind it.
-- **What investors would say first.** Each shark ranks its strongest objections before it lists any strength, so you can prepare the answers.
+- **What to prepare for first.** Each shark ranks its strongest objections, then all four vote on the three that matter most.
+- **Four separate prices.** Each shark sets its price from its own area and explains it. You see the range, never an average.
 - **What decided it.** Each shark names the one factor or withdrawal condition behind its decision.
 - **How to turn a "no" around.** Every reason to refuse comes with the evidence that would change it.
 - **How often real investors raised the same point** in the pitches we studied. These counts are context. They do not decide the result or show your chance of funding.
+
+## Coming back
+
+Save the report. When you return with new evidence, bring it along: fresh sharks judge the business again, and the report shows what improved, what got worse and what is still open.
 
 ## Install
 
@@ -83,7 +91,9 @@ Have these ready. "I don't know" is an acceptable answer to any of them:
 
 ## Example
 
-The founder and the business in this test are made up. These are the decisions after negotiation:
+[A full report in English](examples/coldline-report.md) for a made-up business that all four sharks would back.
+
+The next one went less well. The founder and the business in this test are made up. These are the decisions after negotiation:
 
 | Shark | Decision | Main reason |
 |---|---|---|
@@ -94,13 +104,14 @@ The founder and the business in this test are made up. These are the decisions a
 
 Negotiation changed the terms. The Market Shark first tied its money to selling 400 more units. After reading the Product Shark's card, it put the safety test before any money or sales.
 
-[Read the full report (Arabic)](examples/daffaya-report.ar.md). It was written before the accept and refuse breakdown was added.
+[Read the full report (Arabic)](examples/daffaya-report.ar.md). It was written with an earlier version, before the one-page report.
 
 ## What it can and can't tell you
 
 - **It gives no score or probability of funding.** The data behind it does not prove any factor that predicts a deal.
 - **Decisions can vary.** In a second test on nearly the same facts, the Market Shark asked for evidence instead of investing.
-- **It is not proven to think like real investors.** In a [test on ten real pitches](docs/real-pitch-test.md) with names hidden, the sharks raised 23 of the 26 objections the investors raised, but they also raised 46 others. On the five pitches no shark recognised, they did little better than chance.
+- **Its objections are relevant, but not more accurate than plain Claude's.** In a [test on 31 lesser-known pitches](docs/test-3-lesser-known-pitches.md), the panel's top three matched 37 of 79 real objections. Chance gives about 24, and Claude without the skill matched 41. The skill's value is in the questions, terms and preparation, which this test did not measure. No person has checked the real objections yet.
+- **The four prices are not fully independent.** They come from one model that sees your asking price, so treat them as practice.
 - **It uses more of your plan than a normal chat,** because four agents work through up to three rounds.
 - **It is pitch practice,** not investment or legal advice.
 
@@ -114,7 +125,8 @@ skills/shark-panel/
     shark-*.md                mindset, questions and limits of each shark
     evidence-*.md             real pitches each shark may cite, with links
 docs/evidence.md              how the evidence was gathered, and its limits
-docs/real-pitch-test.md       test against real investor objections
+docs/test-3-lesser-known-pitches.md   latest test, 31 pitches
+docs/real-pitch-test.md       earlier test, ten pitches
 docs/design.ar.md             the approved design (Arabic)
-examples/                     a full sample report (Arabic)
+examples/                     full sample reports (English and Arabic)
 ```

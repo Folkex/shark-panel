@@ -1,3 +1,5 @@
+> A newer and larger test is in [test-3-lesser-known-pitches.md](test-3-lesser-known-pitches.md).
+
 # Test on real pitches: old rules against new rules
 
 24 December 2026. Ten pitches, names hidden, first decision only.
