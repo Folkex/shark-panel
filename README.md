@@ -39,7 +39,7 @@ The first page has the result, each shark's decision and offer, the top three re
 
 - **Why each shark would accept or refuse.** Every factor is listed as a reason to accept, a reason to refuse or not known yet, with the fact from your business behind it.
 - **What to prepare for first.** Each shark ranks its strongest objections, then all four vote on the three that matter most.
-- **Four separate prices.** Each shark sets its price from its own area and explains it. You see the range, never an average.
+- **Your price, and how to defend it.** Each shark sets its own price with its own method. You see the range, never an average, and how to answer when an investor questions yours.
 - **What decided it.** Each shark names the one factor or withdrawal condition behind its decision.
 - **How to turn a "no" around.** Every reason to refuse comes with the evidence that would change it.
 - **How often real investors raised the same point** in the pitches we studied. These counts are context. They do not decide the result or show your chance of funding.
@@ -110,8 +110,9 @@ Negotiation changed the terms. The Market Shark first tied its money to selling 
 
 - **It gives no score or probability of funding.** The data behind it does not prove any factor that predicts a deal.
 - **Decisions can vary.** In a second test on nearly the same facts, the Market Shark asked for evidence instead of investing.
-- **Its objections are relevant, but not more accurate than plain Claude's.** In a [test on 31 lesser-known pitches](docs/test-3-lesser-known-pitches.md), the panel's top three matched 37 of 79 real objections. Chance gives about 24, and Claude without the skill matched 41. The skill's value is in the questions, terms and preparation, which this test did not measure. No person has checked the real objections yet.
-- **The four prices are not fully independent.** They come from one model that sees your asking price, so treat them as practice.
+- **Its objections are relevant, but not more accurate than plain Claude's.** In a [test on 31 new pitches](docs/test-4-valuation-and-prices.md), the panel's top three matched 40 of 98 real objections. Chance gives about 30, and Claude without the skill matched 43. The skill's value is in the questions, terms and preparation, which this test did not measure. No person has checked the real objections yet.
+- **It may leave valuation out of the top three.** Real investors raised it more often than the panel did, so always prepare the "Your price" item.
+- **The four prices use different methods, but come from one model** that sees your asking price. Treat them as practice.
 - **It uses more of your plan than a normal chat,** because four agents work through up to three rounds.
 - **It is pitch practice,** not investment or legal advice.
 
@@ -125,7 +126,8 @@ skills/shark-panel/
     shark-*.md                mindset, questions and limits of each shark
     evidence-*.md             real pitches each shark may cite, with links
 docs/evidence.md              how the evidence was gathered, and its limits
-docs/test-3-lesser-known-pitches.md   latest test, 31 pitches
+docs/test-4-valuation-and-prices.md   latest test, 31 new pitches
+docs/test-3-lesser-known-pitches.md   earlier test, 31 lesser-known pitches
 docs/real-pitch-test.md       earlier test, ten pitches
 docs/design.ar.md             the approved design (Arabic)
 examples/                     full sample reports (English and Arabic)
