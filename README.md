@@ -2,7 +2,7 @@
 
 # Shark Panel
 
-A Claude Code skill that helps founders rehearse an investor pitch. You give your 90-second pitch and four sharks question you live, one question at a time. Then each sets its own price, and they negotiate. You get a one-page report: their decisions, what could end the meeting early, your weakest answers and how to strengthen them, and what to do next.
+A skill for Claude Code and OpenAI Codex that helps founders rehearse an investor pitch. You give your 90-second pitch and four sharks question you live, one question at a time. Then each sets its own price, and they negotiate. You get a one-page report: their decisions, what could end the meeting early, your weakest answers and how to strengthen them, and what to do next.
 
 It answers in English, or in Arabic when you ask.
 
@@ -55,12 +55,19 @@ Save the report. When you return with new evidence, bring it along: fresh sharks
 
 ## Install
 
-You need [Claude Code](https://claude.com/claude-code) and access to this repository.
+You need access to this repository, and [Claude Code](https://claude.com/claude-code) or [Codex](https://developers.openai.com/codex). Download the repository first:
+
+```text
+gh repo clone Folkex/shark-panel
+```
+
+Then copy the skill for the app you use. It is the same skill for both, and you can install it in both.
+
+### Claude Code
 
 **Windows (PowerShell)**
 
 ```powershell
-gh repo clone Folkex/shark-panel
 New-Item -ItemType Directory -Force "$HOME\.claude\skills" | Out-Null
 Copy-Item -Recurse -Force shark-panel\skills\shark-panel "$HOME\.claude\skills\"
 ```
@@ -68,16 +75,31 @@ Copy-Item -Recurse -Force shark-panel\skills\shark-panel "$HOME\.claude\skills\"
 **macOS and Linux**
 
 ```bash
-gh repo clone Folkex/shark-panel
 mkdir -p ~/.claude/skills
 cp -R shark-panel/skills/shark-panel ~/.claude/skills/
 ```
 
-Start a new Claude Code session afterwards.
+### Codex
+
+**Windows (PowerShell)**
+
+```powershell
+New-Item -ItemType Directory -Force "$HOME\.agents\skills" | Out-Null
+Copy-Item -Recurse -Force shark-panel\skills\shark-panel "$HOME\.agents\skills\"
+```
+
+**macOS and Linux**
+
+```bash
+mkdir -p ~/.agents/skills
+cp -R shark-panel/skills/shark-panel ~/.agents/skills/
+```
+
+Start a new session afterwards. To update later, run `git pull` in the `shark-panel` folder and copy again.
 
 ## Use it
 
-Type `/shark-panel`, or just ask:
+In Claude Code, type `/shark-panel`. In Codex, type `$shark-panel`. You can also just ask, although Codex finds the skill more reliably by name:
 
 ```text
 Run the shark panel on my business. I make a battery-powered sleeve that warms
@@ -120,6 +142,7 @@ Negotiation changed the terms. The Market Shark first tied its money to selling 
 - **Its objections are relevant, but not more accurate than plain Claude's.** In a [test on 31 new pitches](docs/test-4-valuation-and-prices.md), the panel's top three matched 40 of 98 real objections. Chance gives about 30, and Claude without the skill matched 43. The skill's value is in the questions, terms and preparation, which this test did not measure. No person has checked the real objections yet.
 - **It may leave valuation out of the top three.** Real investors raised it more often than the panel did, so always prepare the "Your price" item.
 - **The four prices use different methods, but come from one model** that sees your asking price. Treat them as practice.
+- **It has been tested less in Codex.** All the tests above ran in Claude. In Codex we checked that the skill installs and loads, and that four sub-agents can be started and continued the way it describes, using scripted replies in place of a real model. No full session has been run there yet, so the quality of the questions and decisions is not known.
 - **It uses more of your plan than a normal chat,** because four agents work through up to three rounds.
 - **It is pitch practice,** not investment or legal advice.
 
@@ -130,9 +153,11 @@ skills/shark-panel/
   SKILL.md                    how the panel is run
   references/
     rehearsal.md              how the live questions are run
+    codex.md                  how the four sharks are started in Codex
     rules.md                  shared rules, rounds and card format
     shark-*.md                mindset, questions and limits of each shark
     evidence-*.md             real pitches each shark may cite, with links
+  agents/openai.yaml          name and description shown in Codex
 docs/evidence.md              how the evidence was gathered, and its limits
 docs/test-5-live-rehearsal.md   latest test, the live rehearsal
 docs/test-4-valuation-and-prices.md   earlier test, 31 new pitches
