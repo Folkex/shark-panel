@@ -5,6 +5,8 @@ description: Use when a founder wants to test a business, startup idea, pitch or
 
 # Shark Panel
 
+This skill works in Claude Code and in OpenAI Codex.
+
 Four virtual investors hear the founder's pitch, question the founder live, each examine one side of the business, then negotiate for one round. The result is a one-page report: four decisions with their conditions, what could end the meeting early, the three objections to prepare for, and the next steps. The detail follows it. You are the panel's coordinator: you gather information and pass on what is said, and you do not vote.
 
 | Shark | File | Evidence |
