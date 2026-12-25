@@ -1,0 +1,17 @@
+{
+  "name": "folkex",
+  "owner": {
+    "name": "Folkex"
+  },
+  "metadata": {
+    "description": "Skills by Folkex"
+  },
+  "plugins": [
+    {
+      "name": "shark-panel",
+      "source": "./",
+      "description": "Rehearse your investor pitch with four AI sharks.",
+      "category": "productivity"
+    }
+  ]
+}

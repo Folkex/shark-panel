@@ -1,0 +1,14 @@
+{
+  "name": "shark-panel",
+  "displayName": "Shark Panel",
+  "version": "1.0.0",
+  "description": "Rehearse your investor pitch with four AI sharks. They question you live, negotiate, and give you a one-page report. English, or Arabic on request.",
+  "author": {
+    "name": "Folkex",
+    "url": "https://github.com/Folkex"
+  },
+  "homepage": "https://github.com/Folkex/shark-panel",
+  "repository": "https://github.com/Folkex/shark-panel",
+  "license": "MIT",
+  "keywords": ["pitch", "startup", "founder", "investor", "fundraising", "arabic"]
+}
