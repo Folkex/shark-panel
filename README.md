@@ -1,10 +1,10 @@
-<img src="assets/banner.svg" alt="Shark Panel: four sharks for Finance, Market and Brand, Product and Operations, and Founder and Risk" width="100%">
+<img src="assets/banner.svg" alt="Shark Panel, a skill for Claude Code and Codex: four sharks for Finance, Market and Brand, Product and Operations, and Founder and Risk" width="100%">
 
 # Shark Panel
 
 A skill for Claude Code and OpenAI Codex that helps founders rehearse an investor pitch. You give your 90-second pitch and four sharks question you live, one question at a time. Then each sets its own price, and they negotiate. You get a one-page report: their decisions, what could end the meeting early, your weakest answers and how to strengthen them, and what to do next.
 
-It answers in English, or in Arabic when you ask.
+It answers in English, or in Arabic when you ask. The same skill works in both apps.
 
 [Install](#install) · [Use it](#use-it) · [See an example](#example) · [Where the evidence comes from](docs/evidence.md)
 
