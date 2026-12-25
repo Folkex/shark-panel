@@ -55,51 +55,62 @@ Save the report. When you return with new evidence, bring it along: fresh sharks
 
 ## Install
 
-You need access to this repository, and [Claude Code](https://claude.com/claude-code) or [Codex](https://developers.openai.com/codex). Download the repository first:
-
-```text
-gh repo clone Folkex/shark-panel
-```
-
-Then copy the skill for the app you use. It is the same skill for both, and you can install it in both.
+You need [Claude Code](https://claude.com/claude-code) or [Codex](https://developers.openai.com/codex). It is the same skill for both.
 
 ### Claude Code
 
-**Windows (PowerShell)**
+Type these two lines in Claude Code, one after the other:
 
-```powershell
-New-Item -ItemType Directory -Force "$HOME\.claude\skills" | Out-Null
-Copy-Item -Recurse -Force shark-panel\skills\shark-panel "$HOME\.claude\skills\"
-```
-
-**macOS and Linux**
-
-```bash
-mkdir -p ~/.claude/skills
-cp -R shark-panel/skills/shark-panel ~/.claude/skills/
+```text
+/plugin marketplace add Folkex/shark-panel
+/plugin install shark-panel@folkex
 ```
 
 ### Codex
 
-**Windows (PowerShell)**
+Run these two lines in a terminal:
 
-```powershell
-New-Item -ItemType Directory -Force "$HOME\.agents\skills" | Out-Null
-Copy-Item -Recurse -Force shark-panel\skills\shark-panel "$HOME\.agents\skills\"
+```text
+codex plugin marketplace add Folkex/shark-panel
+codex plugin add shark-panel@folkex
 ```
 
-**macOS and Linux**
+### Both at once
+
+If you have [Node.js](https://nodejs.org), this copies the skill into Claude Code, Codex or other apps that read skills:
+
+```text
+npx skills add Folkex/shark-panel
+```
+
+Start a new session afterwards.
+
+<details>
+<summary>Install by hand</summary>
+
+Download the repository, then copy the folder `skills/shark-panel` to `.claude/skills` (Claude Code) or `.agents/skills` (Codex) in your home folder:
 
 ```bash
-mkdir -p ~/.agents/skills
-cp -R shark-panel/skills/shark-panel ~/.agents/skills/
+git clone https://github.com/Folkex/shark-panel
+mkdir -p ~/.claude/skills
+cp -R shark-panel/skills/shark-panel ~/.claude/skills/
 ```
 
-Start a new session afterwards. To update later, run `git pull` in the `shark-panel` folder and copy again.
+On Windows, in PowerShell:
+
+```powershell
+git clone https://github.com/Folkex/shark-panel
+New-Item -ItemType Directory -Force "$HOME\.claude\skills" | Out-Null
+Copy-Item -Recurse -Force shark-panel\skills\shark-panel "$HOME\.claude\skills\"
+```
+
+For Codex, use `.agents` in place of `.claude`. To update later, run `git pull` in the `shark-panel` folder and copy again.
+
+</details>
 
 ## Use it
 
-In Claude Code, type `/shark-panel`. In Codex, type `$shark-panel`. You can also just ask, although Codex finds the skill more reliably by name:
+In Claude Code, type `/shark-panel` and pick it from the list. In Codex, type `$shark-panel`. You can also just ask, although Codex finds the skill more reliably by name:
 
 ```text
 Run the shark panel on my business. I make a battery-powered sleeve that warms
@@ -146,6 +157,12 @@ Negotiation changed the terms. The Market Shark first tied its money to selling 
 - **It uses more of your plan than a normal chat,** because four agents work through up to three rounds.
 - **It is pitch practice,** not investment or legal advice.
 
+## Tell us how it went
+
+This is an early version and we want to hear from real founders. [Open an issue](https://github.com/Folkex/shark-panel/issues) and say which app you used, which question or advice helped, and what was wrong or confusing. Issues are public, so leave out names, numbers and anything confidential about your business.
+
+The skill has no server and collects nothing. Your pitch stays in the app you run it in, under that app's own privacy terms.
+
 ## What's inside
 
 ```text
@@ -165,4 +182,11 @@ docs/test-3-lesser-known-pitches.md   earlier test, 31 lesser-known pitches
 docs/real-pitch-test.md       earlier test, ten pitches
 docs/design.ar.md             the approved design (Arabic)
 examples/                     full sample reports (English and Arabic)
+.claude-plugin/               lets the apps install the skill as a plugin
 ```
+
+## License
+
+[MIT](LICENSE). Details from the Shark Tank Egypt Directory are used under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); see [where the evidence comes from](docs/evidence.md#arab-pitches).
+
+This is an independent project. It is not connected to or endorsed by Shark Tank, Dragons' Den, their broadcasters or their investors.
