@@ -2,7 +2,7 @@
 
 # Shark Panel
 
-A Claude Code skill that helps founders rehearse an investor pitch. Four agents each examine one side of your business, ask what you left out, set their own price and negotiate. You get a one-page report: their decisions, the three objections to prepare for, and what to do next.
+A Claude Code skill that helps founders rehearse an investor pitch. You give your 90-second pitch and four sharks question you live, one question at a time. Then each sets its own price, and they negotiate. You get a one-page report: their decisions, what could end the meeting early, your weakest answers and how to strengthen them, and what to do next.
 
 It answers in English, or in Arabic when you ask.
 
@@ -23,20 +23,25 @@ The sharks are ways of thinking. They do not imitate real investors.
 
 ```mermaid
 flowchart LR
-    A[You describe<br>the business] --> B[Four sharks review it<br>independently]
-    B --> C[You answer up to<br>eight questions]
-    C --> D[Each shark decides]
+    A[You give your<br>90-second pitch] --> B[Four sharks review it<br>independently]
+    B --> C[Live questions,<br>one at a time]
+    C --> H[Second try at your<br>weakest answers]
+    H --> D[Each shark decides]
     D --> E[One round of<br>negotiation]
     E --> F[Vote on the top<br>three objections]
     F --> G[One-page report]
 ```
 
+**The live rehearsal** is the default. The sharks ask up to eight questions, one per message, and follow up once when an answer is vague or two numbers do not agree. They give no hints until the end. Then you see your three weakest answers and can try them again. In a hurry? Say "quick" and you get all the questions in one message.
+
 Each shark reaches one of three decisions: **I'll invest, with conditions**, **I need evidence**, or **I'm out**. Every judgment is marked as documented, your own claim, or unknown. Missing information leads to a question or a condition, never to a rejection. Sharks can say no: a business that loses money on every sale was refused by all four in our test.
 
 ## What the report tells you
 
-The first page has the result, each shark's decision and offer, the top three reasons to invest, the top three objections, and up to three next steps. The detail follows:
+The first page has the result, each shark's decision and offer, what could end the meeting early, the fact to open your pitch with, the top three reasons to invest, the top three objections, and up to three next steps. The detail follows:
 
+- **Your answers.** What an investor would conclude from your weakest answers, and a stronger version built only from facts you gave. Whatever is missing stays in [brackets].
+- **What was not asked.** Common topics the sharks had no time for.
 - **Why each shark would accept or refuse.** Every factor is listed as a reason to accept, a reason to refuse or not known yet, with the fact from your business behind it.
 - **What to prepare for first.** Each shark ranks its strongest objections, then all four vote on the three that matter most.
 - **Your price, and how to defend it.** Each shark sets its own price with its own method. You see the range, never an average, and how to answer when an investor questions yours.
@@ -81,17 +86,18 @@ baby bottles. I'm in Jordan and I want 100,000 JOD for 10%.
 
 For Arabic, add "answer in Arabic" at any point.
 
-Have these ready. "I don't know" is an acceptable answer to any of them:
+Have your pitch ready as you would say it in the room: about 200 words, with your country, the amount and the stake. These help too, and "I don't know" is an acceptable answer to any of them:
 
 - the idea and who it is for
-- country and currency
-- amount asked and stake offered
+- what the money is for
 - sales, and over what period
 - costs and debts
 
 ## Example
 
-[A full report in English](examples/coldline-report.md) for a made-up business that all four sharks would back.
+[A live rehearsal in English](examples/loopjar-rehearsal.md): the questions, the second try and the report, for a made-up founder with weak answers.
+
+[A full report in English](examples/coldline-report.md) for a made-up business that all four sharks would back, written before the live rehearsal existed.
 
 The next one went less well. The founder and the business in this test are made up. These are the decisions after negotiation:
 
@@ -109,6 +115,7 @@ Negotiation changed the terms. The Market Shark first tied its money to selling 
 ## What it can and can't tell you
 
 - **It gives no score or probability of funding.** The data behind it does not prove any factor that predicts a deal.
+- **The live rehearsal has only been tested on made-up founders** [played by Claude](docs/test-5-live-rehearsal.md). It works as designed, but nobody has measured whether real founders do better after it. It cannot judge voice, nerves or body language.
 - **Decisions can vary.** In a second test on nearly the same facts, the Market Shark asked for evidence instead of investing.
 - **Its objections are relevant, but not more accurate than plain Claude's.** In a [test on 31 new pitches](docs/test-4-valuation-and-prices.md), the panel's top three matched 40 of 98 real objections. Chance gives about 30, and Claude without the skill matched 43. The skill's value is in the questions, terms and preparation, which this test did not measure. No person has checked the real objections yet.
 - **It may leave valuation out of the top three.** Real investors raised it more often than the panel did, so always prepare the "Your price" item.
@@ -122,11 +129,13 @@ Negotiation changed the terms. The Market Shark first tied its money to selling 
 skills/shark-panel/
   SKILL.md                    how the panel is run
   references/
+    rehearsal.md              how the live questions are run
     rules.md                  shared rules, rounds and card format
     shark-*.md                mindset, questions and limits of each shark
     evidence-*.md             real pitches each shark may cite, with links
 docs/evidence.md              how the evidence was gathered, and its limits
-docs/test-4-valuation-and-prices.md   latest test, 31 new pitches
+docs/test-5-live-rehearsal.md   latest test, the live rehearsal
+docs/test-4-valuation-and-prices.md   earlier test, 31 new pitches
 docs/test-3-lesser-known-pitches.md   earlier test, 31 lesser-known pitches
 docs/real-pitch-test.md       earlier test, ten pitches
 docs/design.ar.md             the approved design (Arabic)
