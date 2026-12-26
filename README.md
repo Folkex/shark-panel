@@ -6,7 +6,7 @@ A skill for Claude Code and OpenAI Codex that helps founders rehearse an investo
 
 It answers in English, or in Arabic when you ask. The same skill works in both apps.
 
-[Install](#install) · [Use it](#use-it) · [See an example](#example) · [Where the evidence comes from](docs/evidence.md)
+[Install](#install) · [Use it](#use-it) · [See an example](#example) · [Where the evidence comes from](docs/evidence.md) · [Privacy](PRIVACY.md) · [Terms](TERMS.md)
 
 ## The four sharks
 
