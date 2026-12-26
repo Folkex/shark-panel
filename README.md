@@ -96,23 +96,11 @@ Then start a new session.
 <details>
 <summary>Install by hand</summary>
 
-Download the repository, then copy the folder `skills/shark-panel` to `.claude/skills` (Claude Code) or `.agents/skills` (Codex) in your home folder:
+1. On the [repository page](https://github.com/Folkex/shark-panel), choose **Code**, then **Download ZIP**, and unpack it.
+2. Copy the folder `skills/shark-panel` into `.claude/skills` in your home folder for Claude Code, or into `.agents/skills` for Codex. Create the folder if it does not exist.
+3. Start a new session.
 
-```bash
-git clone https://github.com/Folkex/shark-panel
-mkdir -p ~/.claude/skills
-cp -R shark-panel/skills/shark-panel ~/.claude/skills/
-```
-
-On Windows, in PowerShell:
-
-```powershell
-git clone https://github.com/Folkex/shark-panel
-New-Item -ItemType Directory -Force "$HOME\.claude\skills" | Out-Null
-Copy-Item -Recurse -Force shark-panel\skills\shark-panel "$HOME\.claude\skills\"
-```
-
-For Codex, use `.agents` in place of `.claude`. To update later, run `git pull` in the `shark-panel` folder and copy again.
+To update later, download it again and replace the folder.
 
 </details>
 
