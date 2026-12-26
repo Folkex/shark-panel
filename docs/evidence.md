@@ -1,6 +1,6 @@
 # Where the evidence comes from
 
-The sharks may cite real pitches only from the files in `skills/shark-panel/references/`. This page explains how those files were made and what they can support.
+The sharks may cite real pitches only from the files in `plugins/shark-panel/skills/shark-panel/references/`. This page explains how those files were made and what they can support.
 
 ## What was collected
 

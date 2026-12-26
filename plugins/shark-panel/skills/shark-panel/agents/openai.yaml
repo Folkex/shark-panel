@@ -1,4 +1,4 @@
 interface:
   display_name: "Shark Panel"
   short_description: "Rehearse a pitch with four sharks. Asks before starting agents."
-  default_prompt: "Use $shark-panel to test my pitch before I face investors."
+  default_prompt: "Use the Shark Panel skill to test my pitch before I face investors."

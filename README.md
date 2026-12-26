@@ -14,10 +14,10 @@ It answers in English, or in Arabic when you ask. The same skill works in both a
 
 | Shark | Asks | Withdraws when |
 |---|---|---|
-| [**Finance**](skills/shark-panel/references/shark-finance.md) | Does my money come back, and when? | Debt would swallow the funding, every unit loses money with no fix, or you refuse to discuss terms |
-| [**Market and Brand**](skills/shark-panel/references/shark-market.md) | Who buys, and why from you? | Nobody has paid and no purchase test is planned, you can't name a segment, or customers have no reason to switch |
-| [**Product and Operations**](skills/shark-panel/references/shark-product.md) | Does it work, and can it grow? | The problem can't be explained, a safety risk is untested, or growth depends on something you can't secure |
-| [**Founder and Risk**](skills/shark-panel/references/shark-founder.md) | Can I trust this person and this company? | Material facts were hidden, a core asset sits outside the company, or the law is being broken |
+| [**Finance**](plugins/shark-panel/skills/shark-panel/references/shark-finance.md) | Does my money come back, and when? | Debt would swallow the funding, every unit loses money with no fix, or you refuse to discuss terms |
+| [**Market and Brand**](plugins/shark-panel/skills/shark-panel/references/shark-market.md) | Who buys, and why from you? | Nobody has paid and no purchase test is planned, you can't name a segment, or customers have no reason to switch |
+| [**Product and Operations**](plugins/shark-panel/skills/shark-panel/references/shark-product.md) | Does it work, and can it grow? | The problem can't be explained, a safety risk is untested, or growth depends on something you can't secure |
+| [**Founder and Risk**](plugins/shark-panel/skills/shark-panel/references/shark-founder.md) | Can I trust this person and this company? | Material facts were hidden, a core asset sits outside the company, or the law is being broken |
 
 The sharks are ways of thinking. They do not imitate real investors.
 
@@ -111,7 +111,7 @@ Then start a new session.
 <summary>Install by hand</summary>
 
 1. On the [repository page](https://github.com/Folkex/shark-panel), choose **Code**, then **Download ZIP**, and unpack it.
-2. Copy the folder `skills/shark-panel` into `.claude/skills` in your home folder for Claude Code, or into `.agents/skills` for Codex. Create the folder if it does not exist.
+2. Copy the folder `plugins/shark-panel/skills/shark-panel` into `.claude/skills` in your home folder for Claude Code, or into `.agents/skills` for Codex. Create the folder if it does not exist.
 3. Start a new session.
 
 To update later, download it again and replace the folder.
@@ -176,7 +176,7 @@ The skill has no server and collects nothing. Your pitch stays in the app you ru
 ## What's inside
 
 ```text
-skills/shark-panel/
+plugins/shark-panel/skills/shark-panel/
   SKILL.md                    how the panel is run
   references/
     rehearsal.md              how the live questions are run
@@ -192,7 +192,8 @@ docs/test-3-lesser-known-pitches.md   earlier test, 31 lesser-known pitches
 docs/real-pitch-test.md       earlier test, ten pitches
 docs/design.ar.md             the approved design (Arabic)
 examples/                     full sample reports (English and Arabic)
-.claude-plugin/               lets the apps install the skill as a plugin
+plugins/shark-panel/          the plugin: the skill above, its own README, license and icon
+.claude-plugin/               lists the plugin so the apps can install it
 ```
 
 ## License
