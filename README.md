@@ -57,33 +57,41 @@ Save the report. When you return with new evidence, bring it along: fresh sharks
 
 You need [Claude Code](https://claude.com/claude-code) or [Codex](https://developers.openai.com/codex). It is the same skill for both.
 
-### Claude Code
+Open a terminal in the folder where you will work and run this. It needs [Node.js](https://nodejs.org):
 
-Type these two lines in Claude Code, one after the other:
+```text
+npx skills add Folkex/shark-panel
+```
+
+It installs the skill for Claude Code, Codex and other apps that read skills. If it asks which apps to use, choose yours. Then start a new session in the same folder.
+
+- **To use it in every folder,** add `-g`: `npx skills add Folkex/shark-panel -g`
+- **To update later,** run `npx skills update shark-panel`
+
+The `skills` installer is a separate tool that [counts installs anonymously](https://www.skills.sh/docs).
+
+<details>
+<summary>Install as a plugin, without Node.js</summary>
+
+Use this instead of the command above, not as well, or the skill appears twice.
+
+In Claude Code, type these two lines, one after the other:
 
 ```text
 /plugin marketplace add Folkex/shark-panel
 /plugin install shark-panel@folkex
 ```
 
-### Codex
-
-Run these two lines in a terminal:
+For Codex, run these two lines in a terminal:
 
 ```text
 codex plugin marketplace add Folkex/shark-panel
 codex plugin add shark-panel@folkex
 ```
 
-### Both at once
+Then start a new session.
 
-If you have [Node.js](https://nodejs.org), this copies the skill into Claude Code, Codex or other apps that read skills:
-
-```text
-npx skills add Folkex/shark-panel
-```
-
-Start a new session afterwards.
+</details>
 
 <details>
 <summary>Install by hand</summary>
