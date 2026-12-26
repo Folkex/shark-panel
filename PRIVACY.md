@@ -6,7 +6,7 @@ This policy covers [Shark Panel](https://github.com/Folkex/shark-panel), a skill
 
 ## What happens during a rehearsal
 
-The application in which you run Shark Panel processes the material you choose to provide. This may include a pitch, information about your role or team, business figures, answers to practice questions, documents and earlier reports. The skill uses those details to simulate four investor perspectives, check the figures, ask questions and prepare a report. When the application supports separate agents, it may use those agents to review the brief and compare their conclusions within that application.
+The application in which you run Shark Panel processes the material you choose to provide. This may include a pitch, information about your role or team, business figures, answers to practice questions, documents and earlier reports. The skill uses those details to simulate four investor perspectives, check the figures, ask questions and prepare a report. When the application supports separate agents and you agree to them, it uses those agents to review the brief and compare their conclusions within that application.
 
 Shark Panel has no Folkex server, account system, analytics or tracking. The skill does not send your pitch, answers, attachments or reports to Folkex, real investors, advertisers or the sites cited in its examples. Folkex receives no rehearsal data through the skill and therefore retains no copies of it.
 

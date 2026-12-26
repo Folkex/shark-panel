@@ -1,6 +1,6 @@
 # Running the sharks in Codex
 
-The panel needs four sub-agents, one for each shark. The founder asked for them by running this skill, so you do not need to ask again.
+Use this file only after the founder has said yes to the four helper agents, as described in section 1 of `SKILL.md`. Running the skill is not that yes. Without it, start no sub-agent and play the four sharks yourself.
 
 ## Find the tool
 `spawn_agent` is usually in your tool list, under `collaboration`. With some models it is listed as a deferred namespace instead, such as `multi_agent_v1`: load it with tool search first. Only when neither is there do you have no tool that starts sub-agents.

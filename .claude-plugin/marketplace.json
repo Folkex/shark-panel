@@ -10,7 +10,7 @@
     {
       "name": "shark-panel",
       "source": "./",
-      "description": "Rehearse your investor pitch with four AI sharks.",
+      "description": "Rehearse your investor pitch with four AI sharks. Asks before it starts four helper agents, one per shark.",
       "category": "productivity"
     }
   ]
