@@ -4,6 +4,8 @@
 
 A skill for Claude Code and OpenAI Codex that helps founders rehearse an investor pitch. You give your 90-second pitch and four sharks question you live, one question at a time. Then each sets its own price, and they negotiate. You get a one-page report: their decisions, what could end the meeting early, your weakest answers and how to strengthen them, and what to do next.
 
+**It asks before it starts agents.** With your yes, each shark runs as a separate helper agent in your session, so that they judge independently. Without it, one assistant plays all four sharks. [How this works](#helper-agents).
+
 It answers in English, or in Arabic when you ask. The same skill works in both apps.
 
 [Install](#install) · [Use it](#use-it) · [See an example](#example) · [Where the evidence comes from](docs/evidence.md) · [Privacy](PRIVACY.md) · [Terms](TERMS.md)
@@ -23,7 +25,7 @@ The sharks are ways of thinking. They do not imitate real investors.
 
 ```mermaid
 flowchart LR
-    A[You give your<br>90-second pitch] --> B[Four sharks review it<br>independently]
+    A[You give your pitch<br>and choose: agents or not] --> B[Four sharks<br>review it]
     B --> C[Live questions,<br>one at a time]
     C --> H[Second try at your<br>weakest answers]
     H --> D[Each shark decides]
@@ -31,6 +33,18 @@ flowchart LR
     E --> F[Vote on the top<br>three objections]
     F --> G[One-page report]
 ```
+
+### Helper agents
+
+Running four helper agents is a main part of what this skill does, so it tells you and asks first:
+
+- **When:** only after you say yes, and only for that session. It asks again next time.
+- **What:** four agents, one per shark, for up to three rounds each. They work inside your session, with nothing scheduled and nothing left running.
+- **What they get:** your pitch, answers and documents. They are told to read only the skill's files and your brief, not to search the web and not to change files.
+- **Your app's permission prompts stay on.** The skill has no hooks and changes no permission setting.
+- **If you say no,** one assistant plays all four sharks. It uses less of your plan, but the sharks do not judge independently, and the report says so.
+
+### The questions
 
 **The live rehearsal** is the default. The sharks ask up to eight questions, one per message, and follow up once when an answer is vague or two numbers do not agree. They give no hints until the end. Then you see your three weakest answers and can try them again. In a hurry? Say "quick" and you get all the questions in one message.
 
@@ -150,7 +164,7 @@ Negotiation changed the terms. The Market Shark first tied its money to selling 
 - **It may leave valuation out of the top three.** Real investors raised it more often than the panel did, so always prepare the "Your price" item.
 - **The four prices use different methods, but come from one model** that sees your asking price. Treat them as practice.
 - **It has been tested less in Codex.** All the tests above ran in Claude. In Codex we checked that the skill installs and loads, and that four sub-agents can be started and continued the way it describes, using scripted replies in place of a real model. No full session has been run there yet, so the quality of the questions and decisions is not known.
-- **It uses more of your plan than a normal chat,** because four agents work through up to three rounds.
+- **It uses more of your plan than a normal chat,** because four agents work through up to three rounds. Say no to the agents to use less.
 - **It is pitch practice,** not investment or legal advice.
 
 ## Tell us how it went
