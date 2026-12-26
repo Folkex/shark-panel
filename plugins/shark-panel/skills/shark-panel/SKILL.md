@@ -79,7 +79,7 @@ If the founder asks to continue without answering, go on and write "unknown" for
 Add the questions and answers to the brief as facts, each with its grade. After a live rehearsal, add the answer record from `references/rehearsal.md` as well. Send the updated brief to the four agents in parallel and ask for Round 2. If you play the sharks yourself, write the four parts one after the other. Otherwise continue with the same agents through SendMessage in Claude Code, or as `references/codex.md` describes in Codex. If you cannot reach them, start new agents with the text above.
 
 ## 5. Negotiation
-Wait until all four cards have arrived. Send them to every shark as written, or save them in one temporary file and send its path, and ask for Round 3. One round only. If you started new agents, include the text above and the updated brief as well.
+Wait until all four cards have arrived. Send all four to every shark as written, and ask for Round 3. One round only. If you started new agents, include the text above and the updated brief as well.
 
 ## 6. Agree on the top three
 Count the four panel votes: 3 points for a first place, 2 for a second, 1 for a third. The three objections with the most points are the panel's top three. Break a tie by the number of sharks that voted for the objection, then by its place on the card of the shark whose area it is. If two are still level for third place, show both as a shared third. You count; you do not vote or change the result.

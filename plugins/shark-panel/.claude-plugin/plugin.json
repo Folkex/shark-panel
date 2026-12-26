@@ -1,7 +1,7 @@
 {
   "name": "shark-panel",
   "displayName": "Shark Panel",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Rehearse your investor pitch with four AI sharks. They question you live, negotiate, and give you a one-page report. With your yes, it starts four helper agents in your session, one per shark; without it, one Claude plays all four. English, or Arabic on request.",
   "author": {
     "name": "Folkex",
