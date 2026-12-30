@@ -1,12 +1,12 @@
-<img src="assets/banner.svg" alt="Shark Panel, a skill for Claude Code and Codex: four sharks for Finance, Market and Brand, Product and Operations, and Founder and Risk" width="100%">
+<img src="assets/banner.svg" alt="Shark Panel, a skill for Claude Code, Codex and Google Antigravity: four sharks for Finance, Market and Brand, Product and Operations, and Founder and Risk" width="100%">
 
 # Shark Panel
 
-A skill for Claude Code and OpenAI Codex that helps founders rehearse an investor pitch. You give your 90-second pitch and four sharks question you live, one question at a time. Then each sets its own price, and they negotiate. You get a one-page report: their decisions, what could end the meeting early, your weakest answers and how to strengthen them, and what to do next.
+A skill for Claude Code, OpenAI Codex and Google Antigravity that helps founders rehearse an investor pitch. You give your 90-second pitch and four sharks question you live, one question at a time. Then each sets its own price, and they negotiate. You get a one-page report: their decisions, what could end the meeting early, your weakest answers and how to strengthen them, and what to do next.
 
 **It asks before it starts agents.** With your yes, each shark runs as a separate helper agent in your session, so that they judge independently. Without it, one assistant plays all four sharks. [How this works](#helper-agents).
 
-It answers in English, or in Arabic when you ask. The same skill works in both apps.
+It answers in English, or in Arabic when you ask. The same skill works in all three apps.
 
 [Install](#install) · [Use it](#use-it) · [See an example](#example) · [Where the evidence comes from](docs/evidence.md) · [Privacy](PRIVACY.md) · [Terms](TERMS.md)
 
@@ -69,7 +69,7 @@ Save the report. When you return with new evidence, bring it along: fresh sharks
 
 ## Install
 
-You need [Claude Code](https://claude.com/claude-code) or [Codex](https://developers.openai.com/codex). It is the same skill for both.
+You need [Claude Code](https://claude.com/claude-code), [Codex](https://developers.openai.com/codex) or [Google Antigravity](https://antigravity.google). It is the same skill for all three.
 
 Open a terminal in the folder where you will work and run this. It needs [Node.js](https://nodejs.org):
 
@@ -77,7 +77,7 @@ Open a terminal in the folder where you will work and run this. It needs [Node.j
 npx skills add Folkex/shark-panel
 ```
 
-It installs the skill for Claude Code, Codex and other apps that read skills. If it asks which apps to use, choose yours. Then start a new session in the same folder.
+It installs the skill for Claude Code, Codex, Antigravity and other apps that read skills. If it asks which apps to use, choose yours. Then start a new session in the same folder.
 
 - **To use it in every folder,** add `-g`: `npx skills add Folkex/shark-panel -g`
 - **To update later,** run `npx skills update shark-panel`
@@ -111,7 +111,7 @@ Then start a new session.
 <summary>Install by hand</summary>
 
 1. On the [repository page](https://github.com/Folkex/shark-panel), choose **Code**, then **Download ZIP**, and unpack it.
-2. Copy the folder `plugins/shark-panel/skills/shark-panel` into `.claude/skills` in your home folder for Claude Code, or into `.agents/skills` for Codex. Create the folder if it does not exist.
+2. Copy the folder `plugins/shark-panel/skills/shark-panel` into `.claude/skills` in your home folder for Claude Code, or into `.agents/skills` in your home folder for Codex and Antigravity. Create the folder if it does not exist.
 3. Start a new session.
 
 To update later, download it again and replace the folder.
@@ -120,7 +120,7 @@ To update later, download it again and replace the folder.
 
 ## Use it
 
-In Claude Code, type `/shark-panel` and pick it from the list. In Codex, type `$shark-panel`. You can also just ask, although Codex finds the skill more reliably by name:
+In Claude Code, type `/shark-panel` and pick it from the list. In Antigravity, type `/shark-panel`. In Codex, type `$shark-panel`. You can also just ask, although Codex finds the skill more reliably by name:
 
 ```text
 Run the shark panel on my business. I make a battery-powered sleeve that warms
@@ -164,6 +164,7 @@ Negotiation changed the terms. The Market Shark first tied its money to selling 
 - **It may leave valuation out of the top three.** Real investors raised it more often than the panel did, so always prepare the "Your price" item.
 - **The four prices use different methods, but come from one model** that sees your asking price. Treat them as practice.
 - **It has been tested less in Codex.** All the tests above ran in Claude. In Codex we checked that the skill installs and loads, and that four sub-agents can be started and continued the way it describes, using scripted replies in place of a real model. No full session has been run there yet, so the quality of the questions and decisions is not known.
+- **It has not had a full session in Google Antigravity.** In the Antigravity command line app we checked that the skill installs and loads, and that four sub-agents can be started, continued and stopped the way it describes, using scripted replies in place of a real model. The desktop app has not been tried.
 - **It uses more of your plan than a normal chat,** because four agents work through up to three rounds. Say no to the agents to use less.
 - **It is pitch practice,** not investment or legal advice.
 
@@ -181,6 +182,7 @@ plugins/shark-panel/skills/shark-panel/
   references/
     rehearsal.md              how the live questions are run
     codex.md                  how the four sharks are started in Codex
+    antigravity.md            how the four sharks are started in Google Antigravity
     rules.md                  shared rules, rounds and card format
     shark-*.md                mindset, questions and limits of each shark
     evidence-*.md             real pitches each shark may cite, with links
