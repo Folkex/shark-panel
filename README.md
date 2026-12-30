@@ -164,7 +164,7 @@ Negotiation changed the terms. The Market Shark first tied its money to selling 
 - **It may leave valuation out of the top three.** Real investors raised it more often than the panel did, so always prepare the "Your price" item.
 - **The four prices use different methods, but come from one model** that sees your asking price. Treat them as practice.
 - **It has been tested less in Codex.** All the tests above ran in Claude. In Codex we checked that the skill installs and loads, and that four sub-agents can be started and continued the way it describes, using scripted replies in place of a real model. No full session has been run there yet, so the quality of the questions and decisions is not known.
-- **It has not had a full session in Google Antigravity.** In the Antigravity command line app we checked that the skill installs and loads, and that four sub-agents can be started, continued and stopped the way it describes, using scripted replies in place of a real model. The desktop app has not been tried.
+- **It has been tested less in Google Antigravity.** We ran one session there with a made-up business: the four sharks reviewed it as separate agents, and the person running it reported that the rest went well. The quality of the questions and decisions has not been measured there.
 - **It uses more of your plan than a normal chat,** because four agents work through up to three rounds. Say no to the agents to use less.
 - **It is pitch practice,** not investment or legal advice.
 
