@@ -5,7 +5,7 @@ description: Use when a founder wants to test a business, startup idea, pitch or
 
 # Shark Panel
 
-This skill works in Claude Code and in OpenAI Codex.
+This skill works in Claude Code, OpenAI Codex and Google Antigravity.
 
 Four virtual investors hear the founder's pitch, question the founder live, each examine one side of the business, then negotiate for one round. The result is a one-page report: four decisions with their conditions, what could end the meeting early, the three objections to prepare for, and the next steps. The detail follows it. You are the panel's coordinator: you gather information and pass on what is said, and you do not vote.
 
@@ -49,6 +49,7 @@ idea, country and currency, amount asked, stake offered, what the money is for, 
 
 - **Agent tool (Claude Code):** start all four in one message, type `general-purpose`.
 - **`spawn_agent` (Codex):** follow `references/codex.md`. Read it before you start the first shark, also when you are in Codex and do not see this tool.
+- **`invoke_subagent` (Google Antigravity):** follow `references/antigravity.md`. Read it before you start the first shark.
 
 Send each one this text, filling in the angle brackets:
 
@@ -76,7 +77,7 @@ If the founder did not agree to the agents, or you have no tool that starts sub-
 If the founder asks to continue without answering, go on and write "unknown" for whatever was not answered. Never answer on the founder's behalf.
 
 ## 4. First decision
-Add the questions and answers to the brief as facts, each with its grade. After a live rehearsal, add the answer record from `references/rehearsal.md` as well. Send the updated brief to the four agents in parallel and ask for Round 2. If you play the sharks yourself, write the four parts one after the other. Otherwise continue with the same agents through SendMessage in Claude Code, or as `references/codex.md` describes in Codex. If you cannot reach them, start new agents with the text above.
+Add the questions and answers to the brief as facts, each with its grade. After a live rehearsal, add the answer record from `references/rehearsal.md` as well. Send the updated brief to the four agents in parallel and ask for Round 2. If you play the sharks yourself, write the four parts one after the other. Otherwise continue with the same agents through SendMessage in Claude Code, or as `references/codex.md` describes in Codex and `references/antigravity.md` in Antigravity. If you cannot reach them, start new agents with the text above.
 
 ## 5. Negotiation
 Wait until all four cards have arrived. Send all four to every shark as written, and ask for Round 3. One round only. If you started new agents, include the text above and the updated brief as well.
